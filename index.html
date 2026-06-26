@@ -1,0 +1,3303 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="#090812" name="theme-color"/>
+<meta content="Halaman apresiasi untuk Rasellyaa yang merayakan proses, pengorbanan, doa, dan perjalanan yang nggak pernah sia-sia." name="description"/>
+<title>Untuk Rasellyaa — Sebuah Apresiasi untuk Proses</title>
+<style>
+    :root {
+      --bg0: #04040a;
+      --bg1: #090812;
+      --bg2: #120f22;
+      --bg3: #23153a;
+      --bg4: #5b2a68;
+      --glass: rgba(255, 255, 255, 0.06);
+      --glass-2: rgba(255, 255, 255, 0.08);
+      --glass-3: rgba(255, 255, 255, 0.12);
+      --text: #f8eff9;
+      --muted: rgba(248, 239, 249, 0.76);
+      --muted-2: rgba(248, 239, 249, 0.56);
+      --pink: #f28ab8;
+      --pink-2: #ffbddb;
+      --violet: #a283ff;
+      --gold: #d8b45d;
+      --gold-2: #f4db90;
+      --line: rgba(255, 255, 255, 0.08);
+      --shadow: 0 24px 80px rgba(0, 0, 0, 0.38);
+      --shadow-soft: 0 14px 32px rgba(0, 0, 0, 0.18);
+      --r-xl: 34px;
+      --r-lg: 26px;
+      --r-md: 18px;
+      --ease: cubic-bezier(.2,.8,.2,1);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      overflow-x: hidden;
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      background:
+        radial-gradient(circle at 14% 12%, rgba(162, 131, 255, 0.22), transparent 18%),
+        radial-gradient(circle at 80% 18%, rgba(242, 138, 184, 0.16), transparent 16%),
+        radial-gradient(circle at 78% 76%, rgba(244, 219, 144, 0.14), transparent 14%),
+        radial-gradient(circle at 22% 82%, rgba(255, 255, 255, 0.06), transparent 12%),
+        radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.05), transparent 42%),
+        radial-gradient(circle at 10% 40%, rgba(255,255,255,.025), transparent 10%),
+        radial-gradient(circle at 90% 60%, rgba(255,255,255,.02), transparent 12%),
+        linear-gradient(180deg, var(--bg0) 0%, var(--bg1) 20%, var(--bg2) 49%, var(--bg3) 74%, #190f2a 100%);
+    }
+
+    body::before,
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    body::before {
+      background-image:
+        radial-gradient(circle at 8% 18%, rgba(255,255,255,.92) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 16% 68%, rgba(255,255,255,.72) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 28% 22%, rgba(244,219,144,.84) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 44% 16%, rgba(255,255,255,.88) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 54% 78%, rgba(162,131,255,.85) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 68% 12%, rgba(255,255,255,.84) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 82% 58%, rgba(242,138,184,.82) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 92% 28%, rgba(255,255,255,.70) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 10% 86%, rgba(244,219,144,.76) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 86% 88%, rgba(162,131,255,.78) 0 1px, transparent 1.5px);
+      background-size: 180px 180px;
+      mix-blend-mode: screen;
+      opacity: .58;
+      animation: drift 22s linear infinite;
+    }
+
+    body::after {
+      background:
+        radial-gradient(circle at 18% 26%, rgba(255,255,255,.10), transparent 0 18%),
+        radial-gradient(circle at 78% 28%, rgba(255,255,255,.08), transparent 0 16%),
+        radial-gradient(circle at 50% 52%, rgba(255,255,255,.08), transparent 0 20%),
+        radial-gradient(circle at 66% 12%, rgba(244,219,144,.10), transparent 0 12%),
+        radial-gradient(circle at 12% 88%, rgba(242,138,184,.07), transparent 0 18%),
+        radial-gradient(circle at 88% 92%, rgba(162,131,255,.08), transparent 0 20%),
+        repeating-linear-gradient(115deg, rgba(255,255,255,.015) 0 1px, transparent 1px 26px);
+      filter: blur(2px);
+      opacity: .78;
+    }
+
+    .page-wrap {
+      position: relative;
+      z-index: 1;
+      width: min(1220px, calc(100% - 18px));
+      margin: 0 auto;
+      padding: 16px 0 28px;
+    }
+
+    .page-wrap::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background:
+        radial-gradient(circle at 14% 26%, rgba(255,255,255,.04), transparent 0 7px),
+        radial-gradient(circle at 26% 74%, rgba(242,138,184,.035), transparent 0 8px),
+        radial-gradient(circle at 68% 18%, rgba(162,131,255,.035), transparent 0 8px),
+        radial-gradient(circle at 82% 68%, rgba(244,219,144,.03), transparent 0 8px),
+        repeating-radial-gradient(circle at 50% 50%, rgba(255,255,255,.012) 0 1px, transparent 1px 24px);
+      opacity: .7;
+      mix-blend-mode: screen;
+    }
+
+    .intro-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 10000;
+      display: grid;
+      place-items: center;
+      background:
+        radial-gradient(circle at 50% 34%, rgba(255,255,255,.10), transparent 28%),
+        radial-gradient(circle at 16% 18%, rgba(242,138,184,.14), transparent 18%),
+        radial-gradient(circle at 84% 22%, rgba(162,131,255,.14), transparent 18%),
+        radial-gradient(circle at 74% 82%, rgba(244,219,144,.08), transparent 18%),
+        linear-gradient(180deg, rgba(4,4,10,.98), rgba(9,8,18,.98));
+      opacity: 1;
+      transition: opacity 1.35s var(--ease), transform 1.35s var(--ease);
+      transform: scale(1);
+    }
+
+    .intro-overlay.hide {
+      opacity: 0;
+      transform: scale(1.02);
+      pointer-events: none;
+    }
+
+    .intro-card {
+      width: min(780px, calc(100% - 24px));
+      border-radius: 34px;
+      padding: 28px;
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      border: 1px solid rgba(255,255,255,.10);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(18px);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .intro-card::before,
+    .intro-card::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .intro-card::before {
+      width: 260px;
+      height: 260px;
+      left: -120px;
+      top: -120px;
+      background: radial-gradient(circle, rgba(242,138,184,.16), transparent 64%);
+    }
+
+    .intro-card::after {
+      width: 220px;
+      height: 220px;
+      right: -100px;
+      bottom: -100px;
+      background: radial-gradient(circle, rgba(162,131,255,.14), transparent 64%);
+    }
+
+    .intro-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.08);
+      color: rgba(255,255,255,.82);
+      font-size: .92rem;
+      margin-bottom: 16px;
+    }
+
+    .intro-kicker .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: linear-gradient(180deg, var(--pink), var(--gold));
+      box-shadow: 0 0 0 6px rgba(242,138,184,.10);
+    }
+
+    .intro-title {
+      margin: 0;
+      font-size: clamp(2rem, 5vw, 4rem);
+      line-height: 1.02;
+      letter-spacing: -.04em;
+      text-wrap: balance;
+    }
+
+    .intro-title span {
+      background: linear-gradient(135deg, #fff8fd 0%, #ffbadb 24%, #bc9dff 50%, #f6e08f 76%, #fffdf8 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .intro-copy {
+      margin: 16px auto 0;
+      max-width: 56ch;
+      color: rgba(255,255,255,.82);
+      line-height: 1.95;
+      font-size: 1rem;
+      text-wrap: pretty;
+    }
+
+    .intro-live {
+      margin-top: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .intro-chip {
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.05);
+      border: 1px solid rgba(255,255,255,.08);
+      color: rgba(255,255,255,.78);
+      font-size: .88rem;
+    }
+
+    .intro-sequence {
+      margin-top: 24px;
+      display: grid;
+      gap: 10px;
+      justify-items: center;
+    }
+
+    .intro-line {
+      opacity: 0;
+      transform: translateY(8px);
+      transition: opacity .6s var(--ease), transform .6s var(--ease);
+      color: rgba(255,255,255,.88);
+      font-size: .98rem;
+      line-height: 1.8;
+      max-width: 50ch;
+    }
+
+    .intro-line.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .panel,
+    .section,
+    .bottom-cta,
+    .final-box {
+      content-visibility: auto;
+      contain-intrinsic-size: 1px 700px;
+      border: 1px solid rgba(255,255,255,.08);
+      background: linear-gradient(180deg, rgba(12, 12, 20, .30), rgba(8, 8, 16, .22));
+      backdrop-filter: blur(18px);
+      box-shadow: var(--shadow);
+      border-radius: var(--r-xl);
+    }
+
+    .panel {
+      content-visibility: auto;
+      contain-intrinsic-size: 1px 700px;
+      position: relative;
+      overflow: hidden;
+      padding: 22px;
+      animation: pageIn .7s var(--ease) both;
+    }
+
+    @keyframes pageIn {
+      from { opacity: 0; transform: translateY(18px) scale(.99); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .panel::before,
+    .panel::after,
+    .section::before,
+    .section::after,
+    .bottom-cta::before,
+    .bottom-cta::after,
+    .final-box::before,
+    .final-box::after {
+      content: "";
+      position: absolute;
+      pointer-events: none;
+      border-radius: 50%;
+    }
+
+    .panel::before {
+      width: 280px;
+      height: 280px;
+      right: -120px;
+      top: -100px;
+      background: radial-gradient(circle, rgba(242,138,184,.18), transparent 64%);
+    }
+
+    .panel::after {
+      width: 260px;
+      height: 260px;
+      left: -120px;
+      bottom: -120px;
+      background: radial-gradient(circle, rgba(162,131,255,.14), transparent 62%);
+    }
+
+    .topbar {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+
+    .badge,
+    .chip,
+    .mini-pill,
+    .pulse-pill {
+      border: 1px solid rgba(255,255,255,.1);
+      background: rgba(255,255,255,.05);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 16px;
+      border-radius: 999px;
+      color: var(--muted);
+      line-height: 1.35;
+      font-size: .96rem;
+    }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: linear-gradient(180deg, var(--pink), var(--gold));
+      box-shadow: 0 0 0 4px rgba(242,138,184,.12);
+      flex: none;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      border-radius: 999px;
+      padding: 12px 16px;
+      color: var(--text);
+      cursor: pointer;
+      user-select: none;
+      transition: transform .24s var(--ease), box-shadow .24s var(--ease), background .24s var(--ease);
+    }
+
+    .chip:hover { transform: translateY(-2px); }
+    .chip .icon {
+      display: inline-grid;
+      place-items: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--pink), var(--violet), var(--gold));
+      color: #fff;
+      font-weight: 700;
+    }
+
+    .hero {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: 22px;
+      align-items: center;
+      padding: 8px 2px 8px;
+      transform-style: preserve-3d;
+      transition: transform .16s var(--ease);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      font-size: .86rem;
+      color: rgba(255,255,255,.78);
+      margin-bottom: 12px;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .eyebrow::before,
+    .eyebrow::after {
+      content: "";
+      width: 20px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,.72));
+    }
+
+    h1, h2, h3, p {
+      margin: 0;
+    }
+
+    h1 {
+      font-size: clamp(2.35rem, 5vw, 4.95rem);
+      line-height: .98;
+      letter-spacing: -0.05em;
+      font-weight: 800;
+      text-shadow: 0 16px 40px rgba(0,0,0,.34);
+    }
+
+    .title-gradient {
+      background: linear-gradient(135deg, #fff8fd 0%, #ffb8db 24%, #c29cff 50%, #f7e08f 76%, #fffdf8 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-copy {
+      margin-top: 16px;
+      color: rgba(247,239,248,.86);
+      font-size: clamp(1rem, 2.2vw, 1.14rem);
+      line-height: 1.95;
+      max-width: 62ch;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .actions {
+      margin-top: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      appearance: none;
+      border: 0;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 52px;
+      padding: 14px 18px;
+      border-radius: 18px;
+      font-weight: 700;
+      font-family: Arial, Helvetica, sans-serif;
+      letter-spacing: .01em;
+      transition: transform .22s var(--ease), box-shadow .22s var(--ease), filter .22s var(--ease), opacity .22s var(--ease);
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      color: #120c1e;
+      background: linear-gradient(135deg, #f8e9b4, #f7b9d8 38%, #b79dff 72%, #ffffff 118%);
+      box-shadow: 0 18px 36px rgba(0,0,0,.22);
+    }
+
+    .btn-soft {
+      color: #fff;
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.12);
+    }
+
+    .btn.is-leaving,
+    .btn-primary.is-leaving {
+      opacity: .12;
+      transform: translateY(8px) scale(.98);
+      pointer-events: none;
+    }
+
+    .visual {
+      position: relative;
+      min-height: 470px;
+      border-radius: 30px;
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,.08);
+      background:
+        radial-gradient(circle at 50% 18%, rgba(255,255,255,.08), transparent 30%),
+        radial-gradient(circle at 18% 12%, rgba(242,138,184,.18), transparent 18%),
+        radial-gradient(circle at 78% 22%, rgba(162,131,255,.18), transparent 18%),
+        radial-gradient(circle at 72% 82%, rgba(244,219,144,.14), transparent 18%),
+        linear-gradient(180deg, rgba(20,16,37,.90), rgba(9,9,18,.80));
+      box-shadow: var(--shadow-soft);
+      padding: 18px;
+    }
+
+    .visual::before,
+    .visual::after {
+      content: "";
+      position: absolute;
+      inset: auto;
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .visual::before {
+      width: 220px;
+      height: 220px;
+      right: -70px;
+      top: -60px;
+      background: radial-gradient(circle, rgba(242,138,184,.16), transparent 66%);
+    }
+
+    .visual::after {
+      width: 180px;
+      height: 180px;
+      left: -80px;
+      bottom: -70px;
+      background: radial-gradient(circle, rgba(162,131,255,.15), transparent 64%);
+    }
+
+    .orbit {
+      position: absolute;
+      inset: 24px auto auto 24px;
+      width: 84px;
+      height: 84px;
+      border-radius: 50%;
+      border: 1px solid rgba(255,255,255,.10);
+      animation: spin 18s linear infinite;
+      z-index: 1;
+    }
+
+    .orbit::before,
+    .orbit::after {
+      content: "";
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: linear-gradient(180deg, var(--pink), var(--gold));
+      box-shadow: 0 0 0 7px rgba(242,138,184,.10);
+    }
+
+    .orbit::before {
+      top: 18px;
+      left: -4px;
+    }
+
+    .orbit::after {
+      bottom: 16px;
+      right: -4px;
+    }
+
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to   { transform: rotate(360deg); }
+    }
+
+    @keyframes drift {
+      from { transform: translate3d(0,0,0); }
+      to   { transform: translate3d(-180px,-120px,0); }
+    }
+
+    @keyframes shimmer {
+      0%,100% { opacity: .35; transform: translateY(0); }
+      50%     { opacity: 1; transform: translateY(-2px); }
+    }
+
+    @keyframes cometFly {
+      0%   { transform: translate3d(-20vw, -20vh, 0) rotate(18deg); opacity: 0; }
+      12%  { opacity: .95; }
+      100% { transform: translate3d(120vw, 120vh, 0) rotate(18deg); opacity: 0; }
+    }
+
+    @keyframes meteorFall {
+      0%   { transform: translate3d(110vw, -10vh, 0) rotate(-18deg); opacity: 0; }
+      10%  { opacity: .95; }
+      100% { transform: translate3d(-25vw, 110vh, 0) rotate(-18deg); opacity: 0; }
+    }
+
+    .glitter {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        radial-gradient(circle at 10% 10%, rgba(255,255,255,.8) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 18% 65%, rgba(255,255,255,.7) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 27% 28%, rgba(244,219,144,.85) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 45% 18%, rgba(255,255,255,.8) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 58% 77%, rgba(162,131,255,.85) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 72% 14%, rgba(255,255,255,.88) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 84% 55%, rgba(242,138,184,.82) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 94% 24%, rgba(255,255,255,.72) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 8% 88%, rgba(255,255,255,.8) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 36% 84%, rgba(242,138,184,.7) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 70% 88%, rgba(244,219,144,.75) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 88% 80%, rgba(162,131,255,.7) 0 1px, transparent 1.5px);
+      background-size: 180px 180px;
+      mix-blend-mode: screen;
+      opacity: .46;
+      animation: drift 18s linear infinite;
+      z-index: 0;
+    }
+
+    .small-stars,
+    .sky-streaks,
+    .lower-stars {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .star {
+      position: absolute;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: rgba(255,255,255,.9);
+      box-shadow: 0 0 0 5px rgba(255,255,255,.06);
+      animation: twinkle 3.8s ease-in-out infinite;
+    }
+
+    .star.gold {
+      background: rgba(244,219,144,.9);
+      box-shadow: 0 0 0 6px rgba(244,219,144,.08);
+    }
+
+    .star.pink {
+      background: rgba(242,138,184,.92);
+      box-shadow: 0 0 0 6px rgba(242,138,184,.08);
+    }
+
+    .star.violet {
+      background: rgba(162,131,255,.92);
+      box-shadow: 0 0 0 6px rgba(162,131,255,.08);
+    }
+
+    .star:nth-child(2n) { animation-duration: 5s; }
+    .star:nth-child(3n) { animation-duration: 6.2s; }
+    .star:nth-child(4n) { animation-duration: 4.5s; }
+
+    @keyframes twinkle {
+      0%,100% { transform: scale(1); opacity: .35; }
+      50%     { transform: scale(1.8); opacity: 1; }
+    }
+
+    .shooting,
+    .stardust-line,
+    .meteor {
+      position: absolute;
+      opacity: 0;
+      will-change: transform, opacity;
+    }
+
+    .shooting {
+      width: 160px;
+      height: 2px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.95), rgba(244,219,144,.7));
+      filter: drop-shadow(0 0 8px rgba(255,255,255,.45));
+      animation: cometFly 11s linear infinite;
+    }
+
+    .shooting::after {
+      content: "";
+      position: absolute;
+      right: -10px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255,255,255,.95), rgba(255,255,255,.10) 64%, transparent 70%);
+      box-shadow: 0 0 18px rgba(255,255,255,.55);
+    }
+
+    .shooting.s1 { left: 10%; top: 18%; animation-delay: 1s; }
+    .shooting.s2 { left: 4%; top: 56%; animation-delay: 4s; animation-duration: 12s; }
+    .shooting.s3 { left: 28%; top: 8%; animation-delay: 7s; animation-duration: 10s; }
+    .shooting.s4 { left: 62%; top: 18%; animation-delay: 2.8s; animation-duration: 13s; }
+
+    .meteor {
+      width: 130px;
+      height: 2px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, rgba(255,255,255,0), rgba(242,138,184,.95), rgba(162,131,255,.75));
+      filter: drop-shadow(0 0 10px rgba(242,138,184,.45));
+      animation: meteorFall 14s linear infinite;
+    }
+
+    .meteor::before {
+      content: "";
+      position: absolute;
+      right: -12px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(242,138,184,.95), rgba(242,138,184,.08) 65%, transparent 70%);
+      box-shadow: 0 0 22px rgba(242,138,184,.42);
+    }
+
+    .meteor.m1 { top: 4%; right: 0; animation-delay: 5s; }
+    .meteor.m2 { top: 26%; right: -8%; animation-delay: 9s; animation-duration: 15s; }
+
+    .portrait-frame {
+      position: relative;
+      z-index: 1;
+      margin: 0 auto;
+      width: min(100%, 390px);
+      aspect-ratio: 3 / 4;
+      border-radius: 28px;
+      padding: 12px;
+      background: linear-gradient(180deg, rgba(255,255,255,.10), rgba(255,255,255,.03));
+      border: 1px solid rgba(255,255,255,.10);
+      overflow: hidden;
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,.04);
+    }
+
+    .portrait-frame::before {
+      content: "";
+      position: absolute;
+      inset: 12px;
+      border-radius: 20px;
+      border: 1px solid rgba(255,255,255,.12);
+      pointer-events: none;
+      box-shadow: inset 0 0 0 1px rgba(0,0,0,.14);
+    }
+
+    .portrait-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 18px;
+      display: block;
+      filter: saturate(1.02) contrast(1.02);
+    }
+
+    .caption-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      color: rgba(247,239,248,.84);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: .95rem;
+    }
+
+    .floating-note {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 14px;
+      border-radius: 16px;
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.08);
+      backdrop-filter: blur(10px);
+    }
+
+    .sparkle {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: linear-gradient(180deg, var(--gold-2), var(--gold));
+      box-shadow: 0 0 0 6px rgba(244,219,144,.12);
+      flex: none;
+    }
+
+    .section {
+      content-visibility: auto;
+      contain-intrinsic-size: 1px 700px;
+      margin-top: 16px;
+      padding: 22px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .section::before {
+      width: 180px;
+      height: 180px;
+      right: -90px;
+      top: -90px;
+      background: radial-gradient(circle, rgba(162,131,255,.10), transparent 64%);
+    }
+
+    .section::after {
+      width: 220px;
+      height: 220px;
+      left: -120px;
+      bottom: -120px;
+      background: radial-gradient(circle, rgba(242,138,184,.08), transparent 65%);
+    }
+
+    .section-head {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+
+    .section-title {
+      font-size: clamp(1.4rem, 2.9vw, 2rem);
+      line-height: 1.12;
+      letter-spacing: -.03em;
+    }
+
+    .section-title span {
+      color: #f7b4d1;
+    }
+
+    .section-desc {
+      margin-top: 10px;
+      color: var(--muted);
+      max-width: 76ch;
+      line-height: 1.8;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: .98rem;
+    }
+
+    .grid-3,
+    .grid-4,
+    .dual,
+    .split-2,
+    .mini-grid,
+    .photo-grid,
+    .flow-grid,
+    .wide-grid,
+    .deep-grid,
+    .stack-grid {
+      display: grid;
+      gap: 16px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .dual { grid-template-columns: 1.08fr .92fr; }
+    .split-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .mini-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .flow-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .wide-grid { grid-template-columns: 1.2fr .8fr; }
+    .deep-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .stack-grid { grid-template-columns: 1fr; }
+
+    .box,
+    .photo-box,
+    .note-box,
+    .stage-box,
+    .memory-box,
+    .orbit-box,
+    .stat-box,
+    .step-box,
+    .line-box,
+    .deep-box,
+    .meter-box,
+    .cloud-box,
+    .val-box,
+    .promise-box,
+    .sacrifice-box,
+    .hope-box,
+    .reflection-box,
+    .reason-box,
+    .framed-box,
+    .quote-box,
+    .final-box,
+    .glass-box {
+      border-radius: var(--r-lg);
+      background: linear-gradient(180deg, rgba(8, 9, 16, .40), rgba(4, 4, 9, .28));
+      border: 1px solid rgba(255,255,255,.08);
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+      transition: transform .22s var(--ease), border-color .22s var(--ease), box-shadow .22s var(--ease), background .22s var(--ease), opacity .22s var(--ease);
+      cursor: pointer;
+      backdrop-filter: blur(18px);
+    }
+
+    .box:hover,
+    .photo-box:hover,
+    .note-box:hover,
+    .stage-box:hover,
+    .memory-box:hover,
+    .orbit-box:hover,
+    .stat-box:hover,
+    .step-box:hover,
+    .line-box:hover,
+    .deep-box:hover,
+    .meter-box:hover,
+    .cloud-box:hover,
+    .val-box:hover,
+    .promise-box:hover,
+    .sacrifice-box:hover,
+    .hope-box:hover,
+    .reflection-box:hover,
+    .reason-box:hover,
+    .framed-box:hover,
+    .quote-box:hover,
+    .final-box:hover,
+    .glass-box:hover {
+      transform: translateY(-3px);
+      border-color: rgba(255,255,255,.14);
+      box-shadow: 0 18px 40px rgba(0,0,0,.22);
+    }
+
+    .inner {
+      padding: 18px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.05);
+      color: rgba(255,255,255,.84);
+      font-size: .86rem;
+      font-weight: 700;
+      letter-spacing: .02em;
+      margin-bottom: 12px;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .kicker i {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      display: inline-block;
+      background: linear-gradient(180deg, var(--pink), var(--gold));
+    }
+
+    .box h3,
+    .photo-box h3,
+    .note-box h3,
+    .stage-box h3,
+    .memory-box h3,
+    .orbit-box h3,
+    .stat-box h3,
+    .step-box h3,
+    .line-box h3,
+    .deep-box h3,
+    .meter-box h3,
+    .cloud-box h3,
+    .val-box h3,
+    .promise-box h3,
+    .sacrifice-box h3,
+    .hope-box h3,
+    .reflection-box h3,
+    .reason-box h3,
+    .framed-box h3,
+    .quote-box h3,
+    .final-box h3,
+    .glass-box h3 {
+      font-size: 1.08rem;
+      line-height: 1.52;
+      margin-bottom: 10px;
+      letter-spacing: -.01em;
+    }
+
+    .box p,
+    .photo-box p,
+    .note-box p,
+    .stage-box p,
+    .memory-box p,
+    .orbit-box p,
+    .stat-box p,
+    .step-box p,
+    .line-box p,
+    .deep-box p,
+    .meter-box p,
+    .cloud-box p,
+    .val-box p,
+    .promise-box p,
+    .sacrifice-box p,
+    .hope-box p,
+    .reflection-box p,
+    .reason-box p,
+    .framed-box p,
+    .quote-box p,
+    .final-box p,
+    .glass-box p {
+      color: var(--muted);
+      line-height: 1.9;
+      font-size: .98rem;
+      font-family: Arial, Helvetica, sans-serif;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+      white-space: normal;
+    }
+
+    .accent-line {
+      position: absolute;
+      inset: auto 18px 16px 18px;
+      height: 2px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, transparent, rgba(242,138,184,.72), rgba(162,131,255,.72), rgba(244,219,144,.72), transparent);
+      opacity: .86;
+    }
+
+    .aura {
+      position: absolute;
+      inset: auto;
+      border-radius: 50%;
+      pointer-events: none;
+      opacity: .85;
+    }
+
+    .aura.a1 {
+      width: 180px;
+      height: 180px;
+      left: -70px;
+      top: -80px;
+      background: radial-gradient(circle, rgba(242,138,184,.12), transparent 64%);
+    }
+
+    .aura.a2 {
+      width: 160px;
+      height: 160px;
+      right: -80px;
+      bottom: -70px;
+      background: radial-gradient(circle, rgba(244,219,144,.12), transparent 64%);
+    }
+
+    .aura.a3 {
+      width: 150px;
+      height: 150px;
+      left: 20%;
+      top: -70px;
+      background: radial-gradient(circle, rgba(162,131,255,.10), transparent 64%);
+    }
+
+    .storyline {
+      display: grid;
+      grid-template-columns: 1.02fr .98fr;
+      gap: 16px;
+      align-items: stretch;
+    }
+
+    .photo-stack {
+      display: grid;
+      gap: 16px;
+    }
+
+    .photo-box {
+      min-height: 248px;
+      padding: 12px;
+    }
+
+    .photo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      border-radius: 18px;
+      min-height: 224px;
+    }
+
+    .tag {
+      position: absolute;
+      left: 20px;
+      bottom: 18px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(4,4,10,.64);
+      border: 1px solid rgba(255,255,255,.10);
+      color: rgba(255,255,255,.92);
+      font-size: .84rem;
+      font-weight: 700;
+      font-family: Arial, Helvetica, sans-serif;
+      backdrop-filter: blur(10px);
+    }
+
+    .paragraph-box {
+      padding: 20px;
+      min-height: 248px;
+      display: grid;
+      align-content: start;
+    }
+
+    .paragraph-box .big-quote {
+      font-size: 2.5rem;
+      color: rgba(255,255,255,.18);
+      line-height: 1;
+      margin-bottom: 10px;
+    }
+
+    .paragraph-box h3 {
+      font-size: 1.24rem;
+    }
+
+    .section-divider {
+      display: grid;
+      place-items: center;
+      margin: 16px 0;
+      position: relative;
+      z-index: 1;
+    }
+
+    .divider-line {
+      width: min(320px, 74vw);
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,.12), rgba(242,138,184,.35), rgba(162,131,255,.28), rgba(244,219,144,.34), rgba(255,255,255,.12), transparent);
+      position: relative;
+    }
+
+    .divider-line::before {
+      content: "✦";
+      position: absolute;
+      inset: -12px auto auto 50%;
+      transform: translateX(-50%);
+      background: var(--bg1);
+      padding: 0 8px;
+      color: var(--gold-2);
+      text-shadow: 0 0 18px rgba(244,219,144,.3);
+    }
+
+    .music-chamber {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 16px;
+      align-items: center;
+      padding: 18px;
+      border-radius: var(--r-lg);
+      background: linear-gradient(180deg, rgba(10,10,18,.36), rgba(5,5,11,.28));
+      border: 1px solid rgba(255,255,255,.08);
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+      backdrop-filter: blur(18px);
+    }
+
+    .music-chamber::before,
+    .music-chamber::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .music-chamber::before {
+      width: 180px;
+      height: 180px;
+      left: -80px;
+      top: -90px;
+      background: radial-gradient(circle, rgba(242,138,184,.15), transparent 64%);
+    }
+
+    .music-chamber::after {
+      width: 220px;
+      height: 220px;
+      right: -100px;
+      bottom: -110px;
+      background: radial-gradient(circle, rgba(162,131,255,.16), transparent 64%);
+    }
+
+    .music-meta {
+      position: relative;
+      z-index: 1;
+    }
+
+    .music-meta .label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.06);
+      color: rgba(255,255,255,.8);
+      font-size: .86rem;
+      margin-bottom: 10px;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .music-meta h3 {
+      font-size: 1.25rem;
+      margin-bottom: 8px;
+    }
+
+    .music-meta p {
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .music-control {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      gap: 10px;
+      justify-items: end;
+      min-width: min(300px, 100%);
+    }
+
+    .music-display {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      gap: 12px;
+      align-content: start;
+      padding: 16px;
+      border-radius: 22px;
+      background: linear-gradient(180deg, rgba(12, 12, 22, .52), rgba(7, 7, 14, .32));
+      border: 1px solid rgba(255,255,255,.08);
+      box-shadow: 0 18px 38px rgba(0,0,0,.22);
+      backdrop-filter: blur(16px);
+      min-width: 0;
+    }
+
+    .music-display-head {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 12px;
+      align-items: center;
+      min-width: 0;
+    }
+
+    .music-display-copy {
+      min-width: 0;
+      display: grid;
+      gap: 4px;
+    }
+
+    .music-display-label {
+      font-size: .82rem;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,.62);
+    }
+
+    .music-display-copy strong {
+      font-size: 1.02rem;
+      line-height: 1.25;
+      color: rgba(255,255,255,.97);
+      overflow-wrap: anywhere;
+    }
+
+    .music-display-copy span {
+      font-size: .86rem;
+      line-height: 1.4;
+      color: rgba(255,255,255,.72);
+    }
+
+    .music-display-badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 15px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, rgba(242,138,184,.18), rgba(162,131,255,.18), rgba(244,219,144,.16));
+      border: 1px solid rgba(255,255,255,.10);
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,.04);
+      color: #fff;
+      font-size: 1.15rem;
+      flex: none;
+    }
+
+    .music-display-btn {
+      min-height: 46px;
+      width: 100%;
+      justify-content: space-between;
+      padding: 11px 14px;
+      border-radius: 18px;
+      gap: 10px;
+      box-shadow: 0 18px 38px rgba(0,0,0,.22);
+      background: linear-gradient(135deg, rgba(255,255,255,.10), rgba(255,255,255,.05));
+      backdrop-filter: blur(18px);
+    }
+
+    .music-display-btn #musicLabel {
+      font-size: .92rem;
+      letter-spacing: .08em;
+    }
+
+    .music-display-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: rgba(255,255,255,.45);
+      box-shadow: 0 0 0 6px rgba(255,255,255,.08);
+      transition: background .22s var(--ease), box-shadow .22s var(--ease);
+    }
+
+    .music-display.playing .music-display-dot {
+      background: linear-gradient(180deg, var(--pink), var(--gold));
+      box-shadow: 0 0 0 6px rgba(242,138,184,.12);
+    }
+
+    .mini-player {
+      position: fixed;
+      right: max(14px, env(safe-area-inset-right));
+      bottom: max(14px, env(safe-area-inset-bottom));
+      z-index: 1200;
+      width: min(318px, calc(100vw - 28px));
+      padding: 14px;
+      border-radius: 24px;
+      background: linear-gradient(180deg, rgba(12, 12, 22, .92), rgba(7, 7, 14, .86));
+      border: 1px solid rgba(255,255,255,.10);
+      box-shadow: 0 24px 52px rgba(0,0,0,.34);
+      backdrop-filter: blur(18px);
+      display: grid;
+      gap: 12px;
+      pointer-events: auto;
+    }
+
+    .mini-player-head {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 12px;
+      align-items: center;
+      min-width: 0;
+    }
+
+    .mini-player-copy {
+      min-width: 0;
+      display: grid;
+      gap: 4px;
+    }
+
+    .mini-player-copy strong {
+      font-size: .92rem;
+      line-height: 1.2;
+      color: rgba(255,255,255,.96);
+    }
+
+    .mini-player-copy span {
+      font-size: .84rem;
+      line-height: 1.35;
+      color: rgba(255,255,255,.72);
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+    }
+
+    .mini-player-badge {
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, rgba(242,138,184,.18), rgba(162,131,255,.18), rgba(244,219,144,.16));
+      border: 1px solid rgba(255,255,255,.10);
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,.04);
+      color: #fff;
+      font-size: 1.1rem;
+    }
+
+    .mini-player-btn {
+      min-height: 46px;
+      width: 100%;
+      justify-content: space-between;
+      padding: 11px 14px;
+      border-radius: 18px;
+      gap: 10px;
+      box-shadow: 0 18px 38px rgba(0,0,0,.28);
+      background: linear-gradient(135deg, rgba(255,255,255,.11), rgba(255,255,255,.06));
+      backdrop-filter: blur(18px);
+    }
+
+    .mini-player-btn #musicLabel,
+    .mini-player-btn #miniPlayerLabel {
+      font-size: .92rem;
+      letter-spacing: .08em;
+    }
+
+    .mini-player-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: rgba(255,255,255,.45);
+      box-shadow: 0 0 0 6px rgba(255,255,255,.08);
+      transition: background .22s var(--ease), box-shadow .22s var(--ease);
+    }
+
+    .mini-player.playing .mini-player-dot {
+      background: linear-gradient(180deg, var(--pink), var(--gold));
+      box-shadow: 0 0 0 6px rgba(242,138,184,.12);
+    }
+
+    .music-float {
+      position: fixed;
+      right: max(14px, env(safe-area-inset-right));
+      bottom: max(86px, calc(env(safe-area-inset-bottom) + 86px));
+      z-index: 1250;
+      pointer-events: auto;
+    }
+
+    .music-float-btn {
+      appearance: none;
+      border: 1px solid rgba(255,255,255,.12);
+      background: linear-gradient(180deg, rgba(12, 12, 22, .92), rgba(7, 7, 14, .86));
+      color: #fff;
+      min-height: 54px;
+      padding: 12px 16px;
+      border-radius: 18px;
+      box-shadow: 0 24px 52px rgba(0,0,0,.34);
+      backdrop-filter: blur(18px);
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: 800;
+      letter-spacing: .02em;
+      transition: transform .22s var(--ease), box-shadow .22s var(--ease), border-color .22s var(--ease), background .22s var(--ease);
+    }
+
+    .music-float-btn:hover {
+      transform: translateY(-2px);
+      border-color: rgba(255,255,255,.18);
+      box-shadow: 0 28px 60px rgba(0,0,0,.38);
+    }
+
+    .music-float-btn:active {
+      transform: translateY(0) scale(.99);
+    }
+
+    .music-float-btn .icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 999px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, var(--pink), var(--violet), var(--gold));
+      box-shadow: 0 0 0 6px rgba(255,255,255,.06);
+      font-size: .95rem;
+      line-height: 1;
+      flex: none;
+    }
+
+    .music-float.playing .icon {
+      animation: shimmer 2.2s ease-in-out infinite;
+    }
+
+    .music-float .text {
+      font-size: .92rem;
+      white-space: nowrap;
+    }
+
+    
+
+    .music-chamber .track-list,
+    .music-chamber .music-status,
+    .music-chamber .switches,
+    .music-chamber .music-control,
+    .music-chamber .progress,
+    .music-chamber .time-row {
+      display: none !important;
+    }
+
+    .music-action {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 16px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, rgba(255,255,255,.08), rgba(255,255,255,.04));
+      border: 1px solid rgba(255,255,255,.09);
+      color: #fff;
+      cursor: pointer;
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: 700;
+      box-shadow: var(--shadow-soft);
+      transition: transform .22s var(--ease), opacity .22s var(--ease);
+    }
+
+    .music-action:hover {
+      transform: translateY(-2px);
+    }
+
+    .bars {
+      display: inline-flex;
+      gap: 4px;
+      align-items: flex-end;
+      height: 16px;
+    }
+
+    .bars span {
+      width: 4px;
+      border-radius: 999px;
+      background: linear-gradient(180deg, var(--pink-2), var(--gold-2));
+      animation: eq 1.2s ease-in-out infinite;
+    }
+
+    .bars span:nth-child(1) { height: 6px; animation-delay: .0s; }
+    .bars span:nth-child(2) { height: 14px; animation-delay: .15s; }
+    .bars span:nth-child(3) { height: 8px; animation-delay: .3s; }
+    .bars span:nth-child(4) { height: 16px; animation-delay: .45s; }
+
+    @keyframes eq {
+      0%,100% { transform: scaleY(.7); opacity: .75; }
+      50%     { transform: scaleY(1.3); opacity: 1; }
+    }
+
+    .progress {
+      width: 100%;
+      height: 10px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.08);
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,.06);
+    }
+
+    .progress > i {
+      display: block;
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--pink), var(--violet), var(--gold));
+      transition: width .16s linear;
+    }
+
+    .time-row {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      color: rgba(255,255,255,.66);
+      font-size: .84rem;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .switches {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .mini-pill {
+      padding: 8px 12px;
+      border-radius: 999px;
+      color: rgba(255,255,255,.82);
+      font-size: .84rem;
+      font-family: Arial, Helvetica, sans-serif;
+      cursor: pointer;
+      user-select: none;
+      transition: transform .22s var(--ease), background .22s var(--ease), border-color .22s var(--ease);
+    }
+
+    .mini-pill:hover {
+      transform: translateY(-2px);
+    }
+
+    .dark-box.active {
+      background: linear-gradient(180deg, rgba(18,18,30,.95), rgba(7,7,14,.92));
+      border-color: rgba(242,138,184,.18);
+    }
+
+    .list-stack {
+      display: grid;
+      gap: 12px;
+    }
+
+    .line-item {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 12px;
+      align-items: start;
+      padding: 14px 16px;
+      border-radius: 18px;
+      background: rgba(255,255,255,.05);
+      border: 1px solid rgba(255,255,255,.07);
+    }
+
+    .line-item .bullet {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: linear-gradient(180deg, var(--pink), var(--gold));
+      margin-top: 5px;
+      box-shadow: 0 0 0 6px rgba(242,138,184,.10);
+    }
+
+    .line-item strong {
+      display: block;
+      font-size: 1rem;
+      margin-bottom: 5px;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .line-item span {
+      color: var(--muted);
+      line-height: 1.75;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: .95rem;
+    }
+
+    .photo-after-music {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .tall-box {
+      min-height: 220px;
+      padding: 18px;
+    }
+
+    .tall-box p {
+      line-height: 1.9;
+    }
+
+    .meter-wrap {
+      display: grid;
+      gap: 10px;
+    }
+
+    .meter {
+      height: 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.08);
+      background: rgba(255,255,255,.05);
+      overflow: hidden;
+    }
+
+    .meter i {
+      display: block;
+      height: 100%;
+      width: 0;
+      border-radius: inherit;
+      background: linear-gradient(90deg, var(--pink), var(--violet), var(--gold));
+      transition: width .55s var(--ease);
+    }
+
+    .spark-belt,
+    .depth-haze,
+    .constellation-grid,
+    .sky-fog,
+    .star-waves,
+    .lower-orbit,
+    .lower-sparks,
+    .lower-glow {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .spark-belt {
+      background-image:
+        radial-gradient(circle at 6% 18%, rgba(255,255,255,.95) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 12% 62%, rgba(244,219,144,.8) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 20% 28%, rgba(242,138,184,.85) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 31% 72%, rgba(255,255,255,.85) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 46% 18%, rgba(162,131,255,.88) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 60% 64%, rgba(255,255,255,.85) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 72% 24%, rgba(242,138,184,.84) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 86% 72%, rgba(244,219,144,.82) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 94% 18%, rgba(255,255,255,.9) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 44% 88%, rgba(162,131,255,.7) 0 1px, transparent 1.5px);
+      background-size: 240px 240px;
+      opacity: .12;
+      filter: blur(1px);
+      animation: drift 28s linear infinite;
+    }
+
+    .depth-haze {
+      background:
+        radial-gradient(circle at 50% 6%, rgba(242,138,184,.10), transparent 22%),
+        radial-gradient(circle at 50% 94%, rgba(162,131,255,.08), transparent 22%),
+        radial-gradient(circle at 10% 50%, rgba(255,255,255,.05), transparent 16%),
+        radial-gradient(circle at 90% 50%, rgba(255,255,255,.05), transparent 16%);
+      opacity: .9;
+    }
+
+    .constellation-grid {
+      background-image:
+        linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px);
+      background-size: 88px 88px;
+      mask-image: linear-gradient(180deg, rgba(0,0,0,.55), rgba(0,0,0,.15) 38%, rgba(0,0,0,0) 100%);
+      opacity: .24;
+    }
+
+    .sky-fog {
+      background:
+        radial-gradient(circle at 20% 0%, rgba(242,138,184,.09), transparent 18%),
+        radial-gradient(circle at 75% 8%, rgba(162,131,255,.08), transparent 18%),
+        radial-gradient(circle at 50% 50%, rgba(255,255,255,.04), transparent 34%);
+      opacity: .8;
+    }
+
+    .star-waves {
+      background-image:
+        radial-gradient(circle at 10% 10%, rgba(255,255,255,.08) 0 2px, transparent 3px),
+        radial-gradient(circle at 32% 36%, rgba(242,138,184,.08) 0 2px, transparent 3px),
+        radial-gradient(circle at 50% 66%, rgba(162,131,255,.08) 0 2px, transparent 3px),
+        radial-gradient(circle at 72% 16%, rgba(244,219,144,.08) 0 2px, transparent 3px),
+        radial-gradient(circle at 88% 88%, rgba(255,255,255,.08) 0 2px, transparent 3px);
+      background-size: 210px 210px;
+      opacity: .10;
+      animation: drift 36s linear infinite;
+    }
+
+    .lower-orbit {
+      background:
+        radial-gradient(circle at 50% 50%, rgba(242,138,184,.06), transparent 24%),
+        radial-gradient(circle at 10% 20%, rgba(162,131,255,.05), transparent 18%),
+        radial-gradient(circle at 90% 80%, rgba(244,219,144,.05), transparent 18%);
+    }
+
+    .lower-sparks {
+      background-image:
+        radial-gradient(circle at 12% 20%, rgba(255,255,255,.88) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 74% 14%, rgba(242,138,184,.88) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 22% 72%, rgba(162,131,255,.88) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 88% 66%, rgba(244,219,144,.88) 0 1px, transparent 1.5px);
+      background-size: 180px 180px;
+      opacity: .12;
+      animation: drift 40s linear infinite;
+    }
+
+    .lower-glow {
+      background:
+        radial-gradient(circle at 50% 0%, rgba(255,255,255,.05), transparent 34%),
+        radial-gradient(circle at 50% 100%, rgba(255,255,255,.04), transparent 28%);
+      opacity: .9;
+    }
+
+    .bottom-cta {
+      content-visibility: auto;
+      contain-intrinsic-size: 1px 700px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 16px;
+      align-items: center;
+      padding: 22px;
+      margin-top: 16px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .bottom-cta::before {
+      width: 260px;
+      height: 260px;
+      left: -90px;
+      bottom: -110px;
+      background: radial-gradient(circle, rgba(242,138,184,.12), transparent 66%);
+    }
+
+    .bottom-cta::after {
+      width: 220px;
+      height: 220px;
+      right: -90px;
+      top: -110px;
+      background: radial-gradient(circle, rgba(162,131,255,.12), transparent 66%);
+    }
+
+    .bottom-cta h2 {
+      font-size: clamp(1.4rem, 3vw, 2.15rem);
+      line-height: 1.1;
+      margin-bottom: 10px;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+
+    .bottom-cta p {
+      color: var(--muted);
+      line-height: 1.9;
+      max-width: 72ch;
+      font-family: Arial, Helvetica, sans-serif;
+      overflow-wrap: anywhere;
+    }
+
+    .next-btn {
+      white-space: nowrap;
+      padding-inline: 22px;
+    }
+
+    .feedback {
+      position: fixed;
+      inset: auto 14px 14px auto;
+      z-index: 99;
+      padding: 12px 14px;
+      border-radius: 999px;
+      background: rgba(10,10,16,.92);
+      border: 1px solid rgba(255,255,255,.10);
+      box-shadow: var(--shadow-soft);
+      color: rgba(255,255,255,.82);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: .9rem;
+      opacity: 0;
+      transform: translateY(10px);
+      transition: .32s var(--ease);
+      pointer-events: none;
+    }
+
+    .feedback.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .page-transition {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      pointer-events: none;
+      opacity: 0;
+      background:
+        radial-gradient(circle at 50% 50%, rgba(255,255,255,.15), transparent 18%),
+        linear-gradient(180deg, rgba(242,138,184,.18), rgba(162,131,255,.20), rgba(244,219,144,.16), rgba(5,4,11,.95));
+      transform: scale(1.02);
+      transition: opacity .55s var(--ease), transform .55s var(--ease);
+    }
+
+    .page-transition.is-active {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    .launch-signal {
+      position: absolute;
+      inset: auto auto 10% 8%;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255,255,255,.95), rgba(255,255,255,.15) 60%, transparent 70%);
+      box-shadow: 0 0 24px rgba(255,255,255,.5);
+      opacity: .35;
+      animation: shimmer 4.2s ease-in-out infinite;
+      z-index: 0;
+    }
+
+    .float-line {
+      position: absolute;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,.08), transparent);
+      opacity: .5;
+      pointer-events: none;
+    }
+
+    .float-line.l1 { top: 18%; }
+    .float-line.l2 { top: 42%; }
+    .float-line.l3 { top: 64%; }
+    .float-line.l4 { top: 86%; }
+
+    .lower-veil {
+      position: relative;
+      margin-top: 16px;
+      padding: 0 0 6px;
+    }
+
+    .lower-veil::before {
+      content: "";
+      position: absolute;
+      inset: -16px -2px auto -2px;
+      height: 240px;
+      background: radial-gradient(circle at 50% 0%, rgba(255,255,255,.05), transparent 65%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .lower-veil .section,
+    .lower-veil .bottom-cta,
+    .lower-veil .final-box {
+      content-visibility: auto;
+      contain-intrinsic-size: 1px 700px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .stardust-line {
+      position: absolute;
+      height: 2px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.9), rgba(244,219,144,.76), rgba(255,255,255,0));
+      box-shadow: 0 0 12px rgba(255,255,255,.45);
+      opacity: 0;
+      animation: cometFly 13s linear infinite;
+    }
+
+    .stardust-line.sd1 { left: 8%; top: 12%; width: 170px; animation-delay: 2s; }
+    .stardust-line.sd2 { left: 60%; top: 22%; width: 190px; animation-delay: 8s; animation-duration: 15s; }
+    .stardust-line.sd3 { left: 12%; top: 56%; width: 150px; animation-delay: 5s; animation-duration: 12s; }
+
+    .dot-cloud {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        radial-gradient(circle at 10% 12%, rgba(255,255,255,.08) 0 2px, transparent 3px),
+        radial-gradient(circle at 14% 76%, rgba(242,138,184,.08) 0 2px, transparent 3px),
+        radial-gradient(circle at 28% 84%, rgba(162,131,255,.08) 0 2px, transparent 3px),
+        radial-gradient(circle at 44% 18%, rgba(244,219,144,.08) 0 2px, transparent 3px),
+        radial-gradient(circle at 62% 78%, rgba(255,255,255,.08) 0 2px, transparent 3px),
+        radial-gradient(circle at 88% 18%, rgba(255,255,255,.08) 0 2px, transparent 3px),
+        radial-gradient(circle at 90% 82%, rgba(242,138,184,.08) 0 2px, transparent 3px);
+      background-size: 220px 220px;
+      opacity: .14;
+      animation: drift 34s linear infinite;
+    }
+
+    .final-box {
+      content-visibility: auto;
+      contain-intrinsic-size: 1px 700px;
+      margin-top: 16px;
+      padding: 24px;
+      position: relative;
+      overflow: visible;
+      min-height: 220px;
+    }
+
+    .final-box::before {
+      width: 260px;
+      height: 260px;
+      left: -110px;
+      top: -120px;
+      background: radial-gradient(circle, rgba(242,138,184,.14), transparent 66%);
+    }
+
+    .final-box::after {
+      width: 240px;
+      height: 240px;
+      right: -110px;
+      bottom: -120px;
+      background: radial-gradient(circle, rgba(162,131,255,.14), transparent 66%);
+    }
+
+    .final-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .final-lead {
+      padding: 18px;
+      border-radius: 24px;
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      border: 1px solid rgba(255,255,255,.08);
+    }
+
+    .final-lead h3 {
+      font-size: clamp(1.35rem, 2.8vw, 2rem);
+      line-height: 1.25;
+      margin-bottom: 12px;
+    }
+
+    .final-lead p {
+      color: rgba(255,255,255,.82);
+      line-height: 1.95;
+      font-size: 1rem;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+
+    .final-side {
+      display: grid;
+      gap: 12px;
+    }
+
+    .final-mini {
+      padding: 16px 18px;
+      border-radius: 20px;
+      background: rgba(255,255,255,.05);
+      border: 1px solid rgba(255,255,255,.08);
+    }
+
+    .final-mini strong {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 1rem;
+    }
+
+    .final-mini span {
+      color: var(--muted);
+      line-height: 1.8;
+      font-size: .95rem;
+    }
+
+    .final-callout {
+      margin-top: 16px;
+      padding: 18px;
+      border-radius: 24px;
+      background: linear-gradient(135deg, rgba(242,138,184,.12), rgba(162,131,255,.10), rgba(244,219,144,.10));
+      border: 1px solid rgba(255,255,255,.08);
+      backdrop-filter: blur(18px);
+    }
+
+    .final-callout h4 {
+      margin: 0 0 10px;
+      font-size: 1.25rem;
+      line-height: 1.35;
+    }
+
+    .final-callout p {
+      margin: 0;
+      color: rgba(255,255,255,.86);
+      line-height: 1.95;
+      font-size: 1rem;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+
+    .extra-section {
+      content-visibility: auto;
+      contain-intrinsic-size: 1px 700px;
+      margin-top: 16px;
+      padding: 22px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .extra-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .extra-card {
+      padding: 18px;
+      border-radius: 24px;
+      background: rgba(255,255,255,.05);
+      border: 1px solid rgba(255,255,255,.08);
+      backdrop-filter: blur(18px);
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .extra-card::before {
+      content: "";
+      position: absolute;
+      inset: auto -20px -20px auto;
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(162,131,255,.12), transparent 66%);
+      pointer-events: none;
+    }
+
+    .extra-card h3 {
+      margin-bottom: 10px;
+      font-size: 1.04rem;
+    }
+
+    .extra-card p {
+      color: var(--muted);
+      line-height: 1.9;
+      font-size: .96rem;
+    }
+
+    .bottom-note {
+      margin-top: 16px;
+      padding: 20px;
+      border-radius: 24px;
+      background: rgba(255,255,255,.05);
+      border: 1px solid rgba(255,255,255,.08);
+      backdrop-filter: blur(18px);
+    }
+
+    .bottom-note p {
+      line-height: 1.95;
+      color: rgba(255,255,255,.86);
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+
+    .bottom-note strong {
+      display: block;
+      margin-bottom: 10px;
+      font-size: 1.08rem;
+    }
+
+    .transition-words {
+      display: grid;
+      gap: 12px;
+      justify-items: center;
+      margin-bottom: 18px;
+      text-align: center;
+    }
+
+    .transition-words .line {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.05);
+      border: 1px solid rgba(255,255,255,.08);
+      color: rgba(255,255,255,.8);
+      font-size: .88rem;
+    }
+
+    .transition-words .line::before,
+    .transition-words .line::after {
+      content: "";
+      width: 18px;
+      height: 1px;
+      background: rgba(255,255,255,.35);
+    }
+
+
+    .music-stack {
+      display: grid;
+      gap: 14px;
+    }
+
+    .music-status {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .music-status span {
+      padding: 7px 10px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.05);
+      border: 1px solid rgba(255,255,255,.08);
+      color: rgba(255,255,255,.78);
+      font-size: .82rem;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .track-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .track-card {
+      appearance: none;
+      border: 1px solid rgba(255,255,255,.08);
+      background: rgba(255,255,255,.04);
+      border-radius: 18px;
+      padding: 14px 14px 13px;
+      text-align: left;
+      color: #fff;
+      cursor: pointer;
+      box-shadow: var(--shadow-soft);
+      transition: transform .22s var(--ease), border-color .22s var(--ease), background .22s var(--ease), box-shadow .22s var(--ease);
+    }
+
+    .track-card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(255,255,255,.14);
+    }
+
+    .track-card.active {
+      background: linear-gradient(135deg, rgba(242,138,184,.12), rgba(162,131,255,.10), rgba(244,219,144,.08));
+      border-color: rgba(255,255,255,.16);
+      box-shadow: 0 18px 34px rgba(0,0,0,.22);
+    }
+
+    .track-card strong {
+      display: block;
+      margin-bottom: 6px;
+      font-size: .98rem;
+      line-height: 1.35;
+    }
+
+    .track-card span {
+      display: block;
+      color: var(--muted);
+      font-size: .84rem;
+      line-height: 1.55;
+    }
+
+    .moon-bloom {
+      position: absolute;
+      right: 18px;
+      top: 22px;
+      width: 118px;
+      height: 118px;
+      border-radius: 50%;
+      background:
+        radial-gradient(circle at 38% 38%, rgba(255,255,255,.2), rgba(255,255,255,.06) 42%, transparent 68%);
+      border: 1px solid rgba(255,255,255,.08);
+      box-shadow: inset 0 0 30px rgba(255,255,255,.05);
+      opacity: .75;
+      z-index: 0;
+    }
+
+    .ring-arc {
+      position: absolute;
+      right: -4px;
+      top: 92px;
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      border: 1px solid rgba(255,255,255,.05);
+      border-top-color: rgba(242,138,184,.20);
+      border-left-color: rgba(162,131,255,.18);
+      transform: rotate(-18deg);
+      opacity: .65;
+      z-index: 0;
+    }
+
+    .constellation-swoop {
+      position: absolute;
+      left: 14px;
+      bottom: 34px;
+      width: 188px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(244,219,144,.38), rgba(255,255,255,.12), transparent);
+      opacity: .55;
+      z-index: 0;
+    }
+
+    .universe-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .universe-card {
+      padding: 18px;
+      border-radius: 24px;
+      background: linear-gradient(180deg, rgba(10,11,18,.42), rgba(4,4,8,.28));
+      border: 1px solid rgba(255,255,255,.08);
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+      backdrop-filter: blur(18px);
+      transition: transform .22s var(--ease), border-color .22s var(--ease), box-shadow .22s var(--ease);
+    }
+
+    .universe-card::before {
+      content: "";
+      position: absolute;
+      inset: auto -24px -24px auto;
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(162,131,255,.10), transparent 66%);
+      pointer-events: none;
+    }
+
+    .universe-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(255,255,255,.14);
+      box-shadow: 0 18px 40px rgba(0,0,0,.22);
+    }
+
+    .universe-card .mark {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.05);
+      border: 1px solid rgba(255,255,255,.08);
+      color: rgba(255,255,255,.84);
+      font-size: .83rem;
+      margin-bottom: 12px;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .universe-card .mark::before {
+      content: "✦";
+      color: var(--gold-2);
+      font-size: .84rem;
+    }
+
+    .universe-card h3 {
+      font-size: 1.02rem;
+      line-height: 1.45;
+      margin-bottom: 10px;
+    }
+
+    .universe-card p {
+      color: var(--muted);
+      line-height: 1.85;
+      font-size: .95rem;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+
+    @media (max-width: 1000px) {
+      .hero,
+      .dual,
+      .storyline,
+      .music-chamber,
+      .bottom-cta,
+      .photo-after-music,
+      .final-grid,
+      .wide-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .grid-3,
+      .grid-4,
+      .flow-grid,
+      .mini-grid,
+      .deep-grid,
+      .extra-grid,
+      .track-list,
+      .universe-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .visual {
+        min-height: 430px;
+      }
+
+      .music-control {
+        justify-items: start;
+        min-width: 0;
+      }
+
+      .music-display {
+        min-width: 0;
+      }
+
+      .mini-player {
+        width: min(100vw - 20px, 318px);
+      }
+
+      .moon-bloom,
+      .ring-arc,
+      .constellation-swoop {
+        display: none;
+      }
+    }
+
+    @media (max-width: 700px) {
+      .grid-3,
+      .grid-4,
+      .flow-grid,
+      .mini-grid,
+      .deep-grid,
+      .extra-grid,
+      .track-list,
+      .universe-grid,
+      .photo-grid,
+      .split-2,
+      .dual,
+      .storyline,
+      .bottom-cta,
+      .final-grid,
+      .wide-grid,
+      .music-chamber {
+        grid-template-columns: 1fr;
+      }
+
+      .music-control,
+      .music-action,
+      .music-display {
+        width: 100%;
+      }
+
+      .music-action {
+        justify-content: center;
+      }
+    }
+
+    @media (max-width: 900px) and (pointer: coarse) {
+      .glitter,
+      .spark-belt,
+      .depth-haze,
+      .constellation-grid,
+      .sky-fog,
+      .star-waves,
+      .lower-orbit,
+      .lower-sparks,
+      .lower-glow,
+      .shooting,
+      .meteor,
+      .stardust-line,
+      .float-line,
+      .launch-signal,
+      .orbit {
+        display: none !important;
+      }
+
+      body::before,
+      body::after {
+        animation: none !important;
+        opacity: .28;
+        filter: none !important;
+      }
+
+      .panel,
+      .section,
+      .bottom-cta,
+      .final-box,
+      .extra-section,
+      .box,
+      .photo-box,
+      .note-box,
+      .stage-box,
+      .memory-box,
+      .orbit-box,
+      .stat-box,
+      .step-box,
+      .line-box,
+      .deep-box,
+      .meter-box,
+      .cloud-box,
+      .val-box,
+      .promise-box,
+      .sacrifice-box,
+      .hope-box,
+      .reflection-box,
+      .reason-box,
+      .framed-box,
+      .quote-box,
+      .glass-box {
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+        box-shadow: 0 12px 28px rgba(0,0,0,.18);
+      }
+
+      .hero,
+      .music-chamber,
+      .bottom-cta,
+      .final-grid,
+      .storyline,
+      .wide-grid {
+        transform: none !important;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .page-wrap {
+        width: min(100%, calc(100% - 12px));
+      }
+
+      .panel,
+      .section,
+      .bottom-cta,
+      .final-box,
+      .extra-section {
+      content-visibility: auto;
+      contain-intrinsic-size: 1px 700px;
+        border-radius: 24px;
+        padding: 16px;
+      }
+
+      .grid-3,
+      .grid-4,
+      .flow-grid,
+      .mini-grid,
+      .photo-grid,
+      .deep-grid,
+      .extra-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .actions {
+        flex-direction: column;
+      }
+
+      .btn {
+        width: 100%;
+      }
+
+      .visual {
+        min-height: 390px;
+        padding: 12px;
+      }
+
+      .portrait-frame {
+        width: 100%;
+      }
+
+      .caption-row {
+        justify-content: center;
+        text-align: center;
+      }
+
+      .bottom-cta {
+      content-visibility: auto;
+      contain-intrinsic-size: 1px 700px;
+        text-align: center;
+      }
+
+      .next-btn {
+        width: 100%;
+      }
+
+      .shooting,
+      .meteor {
+        opacity: .28;
+      }
+
+      .final-lead h3 {
+        font-size: 1.28rem;
+      }
+
+      .intro-card {
+        padding: 22px;
+      }
+
+      .intro-copy {
+        font-size: .98rem;
+      }
+    }
+  </style>
+</head>
+<body>
+<div aria-hidden="false" class="intro-overlay" id="introOverlay">
+<div class="intro-card">
+<div class="intro-kicker"><span class="dot"></span> Sebentar...</div>
+<h1 class="intro-title"><span>Sebelum masuk ke inti,</span><br/> tarik napas dulu.</h1>
+<p class="intro-copy">Halaman ini disusun pelan supaya setiap kalimatnya benar-benar terasa. Bukan buat membesar-besarkan apa pun, tapi buat bilang satu hal yang jujur: yang kamu lewati itu nyata, yang kamu tahan itu berat, dan yang kamu hasilkan itu lahir dari usaha yang nggak main-main.</p>
+<div class="intro-live">
+<span class="intro-chip">pelan</span>
+<span class="intro-chip">hangat</span>
+<span class="intro-chip">jujur</span>
+</div>
+<div aria-live="polite" class="intro-sequence" id="introSequence">
+<div class="intro-line">jangan buru-buru...</div>
+<div class="intro-line">biarkan isi hati masuk pelan-pelan...</div>
+<div class="intro-line">karena yang ini ditulis dengan sungguh-sungguh.</div>
+</div>
+</div>
+</div>
+<div class="page-transition" id="pageTransition"></div>
+<div class="feedback" id="feedback">Kotaknya jadi lebih hidup ✨</div>
+<main class="page-wrap" id="mainPage">
+<section class="panel" id="top">
+<div class="glitter"></div>
+<div aria-hidden="true" class="small-stars">
+<span class="star gold" style="left:8%; top:15%;"></span>
+<span class="star pink" style="left:12%; top:32%;"></span>
+<span class="star violet" style="left:19%; top:10%;"></span>
+<span class="star" style="left:26%; top:24%;"></span>
+<span class="star gold" style="left:42%; top:16%;"></span>
+<span class="star violet" style="left:52%; top:30%;"></span>
+<span class="star pink" style="left:62%; top:12%;"></span>
+<span class="star" style="left:71%; top:28%;"></span>
+<span class="star gold" style="left:82%; top:12%;"></span>
+<span class="star pink" style="left:90%; top:34%;"></span>
+<span class="star violet" style="left:77%; top:67%;"></span>
+<span class="star" style="left:51%; top:78%;"></span>
+<span class="star gold" style="left:32%; top:72%;"></span>
+<span class="star pink" style="left:17%; top:80%;"></span>
+<span class="star violet" style="left:4%; top:52%;"></span>
+<span class="star gold" style="left:95%; top:70%;"></span>
+<span class="star" style="left:6%; top:90%;"></span>
+<span class="star pink" style="left:45%; top:89%;"></span>
+</div>
+<div class="sky-streaks">
+<div class="shooting s1"></div>
+<div class="shooting s2"></div>
+<div class="shooting s3"></div>
+<div class="shooting s4"></div>
+<div class="meteor m1"></div>
+<div class="meteor m2"></div>
+</div>
+<div class="float-line l1"></div>
+<div class="float-line l2"></div>
+<div class="float-line l3"></div>
+<div class="float-line l4"></div>
+<div class="topbar">
+<div class="badge"><span class="dot"></span> Ucapan yang sudah lama ingin kusampaikan, dan sekarang waktunya dibuka pelan-pelan</div>
+<div class="chip" id="spaceModeToggle"><span class="icon">✦</span><span>Buka ruang pelan</span></div>
+</div>
+<div class="hero">
+<div>
+<div class="eyebrow">Apresiasi • proses • doa • semesta</div>
+<h1><span class="title-gradient">Teruntuk Rasellyaa,</span><br/> yang selalu berjuang demi yang diimpikan.</h1>
+<p class="hero-copy">Ini bukan cuma halaman apresiasi. Ini juga cara sederhana buat mengakui bahwa perjalananmu nggak pernah sesingkat yang orang lihat. Ada target yang dikejar, ada beban yang dipeluk diam-diam, ada rasa capek yang nggak sempat dipamerkan, ada pengorbanan yang sering nggak disebut, lalu di tengah semua itu kamu tetap milih melangkah. Itu nggak kecil. Itu luar biasa.</p>
+<div class="actions">
+<a class="btn btn-primary" href="#proses">Baca yang paling dalam</a>
+<a class="btn btn-soft" href="#galeri">Lihat foto &amp; ruang musik</a>
+</div>
+</div>
+<div class="visual">
+<div class="depth-haze"></div>
+<div class="constellation-grid"></div>
+<div class="sky-fog"></div>
+<div class="star-waves"></div>
+<div class="glitter"></div>
+<div aria-hidden="true" class="moon-bloom"></div>
+<div aria-hidden="true" class="ring-arc"></div>
+<div aria-hidden="true" class="constellation-swoop"></div>
+<div aria-hidden="true" class="orbit"></div>
+<div aria-hidden="true" class="launch-signal"></div>
+<div class="portrait-frame">
+<img alt="Foto utama Rasellyaa" src="foto17.png"/>
+</div>
+<div class="caption-row" style="margin-top: 14px;">
+<div class="floating-note"><span class="sparkle"></span> Tenang di luar, semesta di dalam.</div>
+<div class="floating-note"><span class="sparkle"></span> Hasilnya ada karena prosesnya panjang.</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section universe-panel">
+<div class="section-head">
+<div>
+<h2 class="section-title">Jejak yang tak kelihatan, tapi <span>tetap bersinar</span></h2>
+<p class="section-desc">Halaman ini nggak cuma tentang hasil. Ini juga tentang bagian-bagian yang diam-diam membentukmu: lelah yang disimpan, langkah yang dipaksa tetap maju, pengorbanan yang nggak diumumkan, lalu keberanian yang muncul lagi setiap kali kamu hampir menyerah.</p>
+</div>
+</div>
+<div class="universe-grid">
+<article class="universe-card tap-card" tabindex="0">
+<div class="mark">Lelah</div>
+<h3>Rasa capek bukan titik lemah.</h3>
+<p>Itu tanda kamu sudah berkali-kali memberi lebih dari yang kelihatan. Biarpun pelan, kamu tetap hadir, tetap mengusahakan, dan tetap nggak lari dari tanggung jawabmu.</p>
+</article>
+<article class="universe-card tap-card" tabindex="0">
+<div class="mark">Jatuh</div>
+<h3>Pernah jatuh bukan berarti selesai.</h3>
+<p>Yang jatuh justru sering belajar membaca arah dengan lebih jujur. Dari situ, langkah berikutnya jadi lebih sadar, lebih hati-hati, dan lebih kuat.</p>
+</article>
+<article class="universe-card tap-card" tabindex="0">
+<div class="mark">Pengorbanan</div>
+<h3>Ada banyak yang kamu tahan diam-diam.</h3>
+<p>Waktu santai yang dipangkas, tenaga yang habis, dan rasa nggak nyaman yang dipilih demi sesuatu yang kamu anggap penting—itu semua nyata, dan pantas dihormati.</p>
+</article>
+<article class="universe-card tap-card" tabindex="0">
+<div class="mark">Lebih kuat</div>
+<h3>Kegagalan nggak mengurangi nilaimu.</h3>
+<p>Dia cuma nambah lapisan pengalaman, bikin bahumu lebih siap, dan hatimu lebih tahu cara bertahan tanpa kehilangan lembut.</p>
+</article>
+</div>
+</section>
+<section class="section" id="proses">
+<div class="section-head">
+<div>
+<h2 class="section-title">Bukan cuma apresiasi, tapi <span>validasi buat prosesnya</span></h2>
+<p class="section-desc">Karena kemenangan kecil sering terlihat manis dari luar, padahal di dalamnya ada malam yang dipotong, pikiran yang dipaksa fokus, dan hati yang harus tetap tenang ketika beban datang bertumpuk.</p>
+</div>
+</div>
+<div class="grid-3">
+<article class="box tap-card" tabindex="0"><div class="inner"><div class="kicker"><i></i> Target yang dibawa</div><h3>Setiap langkah punya beban ekspektasi.</h3><p>Waktu orang lain cuma lihat hasil, kamu yang ngerasain beratnya nyesuain diri, ngerjain dari nol, dan tetap ngurus banyak hal sekaligus tanpa kehilangan arah.</p></div><div class="accent-line"></div></article>
+<article class="box tap-card" tabindex="0"><div class="inner"><div class="kicker"><i></i> Jalan yang dipilih</div><h3>Ikut lomba itu bukan sekadar tampil.</h3><p>Itu soal persiapan, rasa takut, harapan, dan keberanian buat tetap hadir dengan kepala tegak walau banyak beban nempel di dada.</p></div><div class="accent-line"></div></article>
+<article class="box tap-card" tabindex="0"><div class="inner"><div class="kicker"><i></i> Nama yang dijaga</div><h3>Bukan cuma soal hasil, tapi soal menjaga sikap di tengah beratnya beban.</h3><p>Bukan cuma nilai, tapi konsistensi, cara kamu tetap berusaha, dan cara kamu menjaga diri supaya nggak patah di tengah jalan.</p></div><div class="accent-line"></div></article>
+</div>
+</section>
+<div class="section-divider"><div class="divider-line"></div></div>
+<section class="section" id="galeri">
+<div class="section-head">
+<div>
+<h2 class="section-title">Foto, lalu <span>ruang lagu</span> setelah foto pertama</h2>
+<p class="section-desc">Ruang lagu diletakkan setelah foto pertama supaya ritmenya terasa: lihat dulu, diam sebentar, dengarkan baik-baik, lalu lanjut lagi dengan dada yang sedikit lebih tenang.</p>
+</div>
+</div>
+<div class="storyline">
+<div class="photo-stack">
+<figure class="photo-box tap-card">
+<img alt="Foto apresiasi kiri" src="foto19.png"/>
+<figcaption class="tag">Yang terlihat tenang, tapi penuh cerita</figcaption>
+</figure>
+<section class="music-chamber" id="musicChamber">
+<div class="music-meta music-stack">
+<div class="label"><span class="dot"></span> Ruang lagu</div>
+<h3>dua lagu, satu alur yang pelan</h3>
+<p class="muted">Diputar berurutan: <span style="color:#fff">Sebuah Apresiasi untuk Proses</span> lalu <span style="color:#fff">Patah Tumbuh, yang Hilang Berganti</span>. Biar ruangnya terasa seperti malam yang hangat, pelan, dan nggak berisik.</p>
+</div>
+<div class="music-display" aria-live="polite">
+  <div class="music-display-head">
+    <div class="music-display-badge">♫</div>
+    <div class="music-display-copy">
+      <span class="music-display-label">Now Playing</span>
+      <strong id="musicNowTitle">Sebuah Apresiasi untuk Proses</strong>
+      <span id="musicStateText">Autoplay aktif</span>
+    </div>
+  </div>
+  <button class="music-action music-display-btn" id="musicToggle" type="button" aria-pressed="false">
+    <span class="music-display-dot"></span>
+    <span id="musicLabel">OFF</span>
+  </button>
+</div>
+</section>
+</div>
+<div class="photo-stack">
+<figure class="photo-box tap-card">
+<img alt="Foto apresiasi kanan" src="foto18.png"/>
+<figcaption class="tag">Langkah yang patut dibanggakan</figcaption>
+</figure>
+<article class="paragraph-box quote-box tap-card">
+<div class="big-quote">“</div>
+<h3>Yang paling berat itu bukan hasilnya, tapi perjalanan buat sampai ke sana.</h3>
+<p>Ada hari yang rasanya pengen langsung selesai. Ada hari yang bikin kepala penuh karena ekspektasi datang dari banyak arah. Ada hari yang capeknya numpuk karena kamu harus tetap kelihatan baik-baik saja. Hal-hal kayak gitu nyata, dan halaman ini sengaja bilang: itu berat, itu layak diakui, dan kamu nggak pernah sendirian di dalamnya.</p>
+</article>
+</div>
+</div>
+</section>
+<section class="section lower-veil">
+<div class="spark-belt"></div>
+<div class="section-head">
+<div>
+<h2 class="section-title">Kalau dijelaskan satu-satu, <span>inilah yang terasa</span></h2>
+<p class="section-desc">Bukan untuk memperpanjang rasa, tapi supaya yang selama ini cuma disebut “capek” bisa dibaca lebih jujur. Karena ada banyak bagian dari perjuangan yang baru terasa setelah semuanya lewat.</p>
+</div>
+</div>
+<div class="grid-4">
+<article class="box tap-card"><div class="inner"><div class="kicker"><i></i> Ekspektasi</div><h3>Yang dituntut sering lebih cepat dari kemampuan untuk istirahat.</h3><p>Makanya banyak orang tumbuh sambil nahan lelah, sambil nyari cara biar tetap rapi. Kamu juga ada di sana, dan itu bukan hal kecil.</p></div><div class="accent-line"></div></article>
+<article class="box tap-card"><div class="inner"><div class="kicker"><i></i> Lomba</div><h3>Ikut lomba itu bukan sekadar tampil.</h3><p>Itu soal persiapan, rasa takut, harapan, dan keberanian buat tetap hadir meski dalam hati ada banyak yang lagi ditata pelan-pelan.</p></div><div class="accent-line"></div></article>
+<article class="box tap-card"><div class="inner"><div class="kicker"><i></i> Sekolah dan nama baik</div><h3>Bukan cuma soal hasil, tapi soal menjaga sikap di tengah beratnya beban.</h3><p>Bukan cuma nilai, tapi konsistensi, cara kamu tetap berusaha, dan cara kamu menjaga diri supaya nggak patah di tengah jalan.</p></div><div class="accent-line"></div></article>
+<article class="box tap-card"><div class="inner"><div class="kicker"><i></i> Harapan</div><h3>Rasa ingin berhasil sering diam-diam jadi bahan bakar paling kuat.</h3><p>Dan harapan itu sering jadi tenaga yang nggak kelihatan, tapi paling penting buat bikin kamu terus maju.</p></div><div class="accent-line"></div></article>
+</div>
+<div class="section-divider"><div class="divider-line"></div></div>
+<div class="flow-grid">
+<article class="deep-box tap-card"><div class="inner"><div class="kicker"><i></i> Bintang</div><h3>Bintang kecil di belakang halaman.</h3><p> Melambangkan harapan dan keinginan yang terus bercahaya.</p></div><div class="aura a1"></div></article>
+<article class="deep-box tap-card"><div class="inner"><div class="kicker"><i></i> Violet dust</div><h3>Serpihan cahaya ungu yang halus.</h3><p>Warna ungu melambangkan kehangatan dan keindahan yang tersembunyi.</p></div><div class="aura a2"></div></article>
+<article class="deep-box tap-card"><div class="inner"><div class="kicker"><i></i> Golden dust</div><h3>Kilau kecil yang nggak berisik.</h3><p>Seperti apa yang kamu perjuangkan, meski banyak pengorbanan kamu tidak berisik dan cukup menerimanya.</p></div><div class="aura a3"></div></article>
+</div>
+</section>
+<section class="section lower-veil">
+<div class="spark-belt"></div>
+<div class="section-head">
+<div>
+<h2 class="section-title">Validasi yang jujur, <span>bukan pujian kosong</span></h2>
+<p class="section-desc">Bagian ini sengaja menegaskan bahwa capek, lelah, dan pengorbanan memang bagian dari proses. Itu bukan kelemahan. Itu bukti kalau kamu benar-benar lagi berjuang.</p>
+</div>
+</div>
+<div class="split-2">
+<article class="memory-box tap-card"><div class="inner"><div class="kicker"><i></i> Saat semangat turun</div><h3>Wajar kalau kadang hati pengen berhenti.</h3><p>Perjalanan yang panjang memang bikin semangat naik turun. Yang bikin kamu tetap berharga bukan karena selalu kuat, tapi karena tetap lanjut walau pernah hampir patah.</p></div><div class="accent-line"></div></article>
+<article class="memory-box tap-card"><div class="inner"><div class="kicker"><i></i> Saat beban numpuk</div><h3>Beratnya sering datang tanpa permisi.</h3><p>Di antara target, lomba, sekolah, dan tekanan buat tetap baik, capek itu logis. Jadi, halaman ini nggak mau pura-pura semuanya ringan.</p></div><div class="accent-line"></div></article>
+</div>
+</section>
+<section class="section lower-veil bottom-space">
+<div class="spark-belt"></div>
+<div class="depth-haze"></div>
+<div class="constellation-grid"></div>
+<div class="star-waves"></div>
+<div class="stardust-line sd1"></div>
+<div class="stardust-line sd2"></div>
+<div class="stardust-line sd3"></div>
+<div class="section-head">
+<div>
+<h2 class="section-title">Rasa bangga yang <span>tetap ditaruh pelan</span></h2>
+<p class="section-desc">Kotak-kotak ini sengaja dibuat gelap, lalu berubah sedikit saat disentuh, supaya rasanya tetap pelan tapi tetap hidup.</p>
+</div>
+</div>
+<div class="grid-3">
+<article class="box tap-card"><div class="inner"><div class="kicker"><i></i> Yang terlihat</div><h3>Kotak-kotak ini sengaja gelap, lalu berubah sedikit saat disentuh.</h3><p>Biar sesuai permintaan: kotaknya tenang, tapi tetap elegan dan hidup.</p></div><div class="accent-line"></div></article>
+<article class="box tap-card"><div class="inner"><div class="kicker"><i></i> Yang terasa</div><h3>Apresiasi ini nggak berhenti di “selamat”.</h3><p>Itu alasan kenapa apresiasi ini nggak berhenti di “selamat”, tapi terus sampai ke “aku ngerti kamu capek”.</p></div><div class="accent-line"></div></article>
+<article class="box tap-card"><div class="inner"><div class="kicker"><i></i> Yang layak dijaga</div><h3>Keberhasilanmu terasa lebih mahal karena ada beban di baliknya.</h3><p>Dan justru karena itu, keberhasilanmu terasa lebih mahal. Nggak semua orang lihat beban di balik senyummu.</p></div><div class="accent-line"></div></article>
+</div>
+</section>
+<section class="section lower-veil">
+<div class="spark-belt"></div>
+<div class="section-head">
+<div>
+<h2 class="section-title">Harapan tahun ini, <span>disusun dengan rapih.</span></h2>
+<p class="section-desc">Semoga yang kamu harapkan bisa terwujud, dan semoga usaha yang kamu tanam pelan-pelan berubah jadi hasil yang benar-benar kamu syukuri.</p>
+</div>
+</div>
+<div class="mini-grid">
+<article class="step-box tap-card"><div class="inner"><div class="kicker"><i></i> Harapan 1</div><h3>Semoga semua usaha kecilmu nggak ada yang sia-sia.</h3><p>Hal-hal yang kelihatan kecil sering justru jadi pondasi paling kuat.</p></div></article>
+<article class="step-box tap-card"><div class="inner"><div class="kicker"><i></i> Harapan 2</div><h3>Semoga kamu punya cukup ruang buat istirahat tanpa rasa bersalah.</h3><p>Karena orang yang serius berjuang juga berhak buat bernapas.</p></div></article>
+<article class="step-box tap-card"><div class="inner"><div class="kicker"><i></i> Harapan 3</div><h3>Semoga hasilnya bukan cuma ramai, tapi juga membahagiakan.</h3><p>Supaya yang kamu capai terasa benar-benar pas di hati.</p></div></article>
+<article class="step-box tap-card"><div class="inner"><div class="kicker"><i></i> Harapan 4</div><h3>Semoga doa orang rumah jadi pelindung yang nggak pernah capek.</h3><p>Doa mereka semoga jadi payung yang nggak pernah retak.</p></div></article>
+</div>
+</section>
+<section class="section lower-veil">
+<div class="spark-belt"></div>
+<div class="section-head">
+<div>
+<h2 class="section-title">Biar lebih dalam, <span>ini ruang refleksi kecil</span></h2>
+<p class="section-desc">Rasa lelah, rasa ingin berhasil, rasa takut gagal, dan rasa ingin membanggakan orang rumah semuanya campur jadi satu. Itu manusiawi, dan halaman ini sengaja mengakuinya tanpa mengurangi nilainya.</p>
+</div>
+</div>
+<div class="split-2">
+<article class="reflection-box tap-card"><div class="inner"><div class="kicker"><i></i> Tentang usaha</div><h3>Usaha itu sering nggak kelihatan saat dijalani.</h3><p>Yang kelihatan cuma hasil akhir. Padahal yang bikin kamu sampai sana adalah ribuan keputusan kecil buat tetap jalan meski badan lelah dan pikiran penuh.</p></div><div class="accent-line"></div></article>
+<article class="reflection-box tap-card"><div class="inner"><div class="kicker"><i></i> Tentang takut</div><h3>Takut gagal itu bukan tanda kamu lemah.</h3><p>Karena saat kamu berharap tinggi, kamu juga harus siap menghadapi rasa takut gagal. Dan itu berat, apalagi kalau kamu bawa semuanya sendirian.</p></div><div class="accent-line"></div></article>
+</div>
+</section>
+<section class="section lower-veil">
+<div class="spark-belt"></div>
+<div class="section-head">
+<div>
+<h2 class="section-title">Ruang terakhir sebelum tombol <span>pesan</span></h2>
+<p class="section-desc">Di sini isinya bukan sekadar pujian, tapi pengakuan bahwa perjuanganmu nyata. Dan pengakuan yang jujur sering jauh lebih ngena daripada kata-kata yang terlalu manis.</p>
+</div>
+</div>
+<div class="storyline">
+<article class="quote-box tap-card tall-box">
+<div class="inner">
+<div class="kicker"><i></i> Validasi paling penting</div>
+<h3>Aku lihat betapa nggak mudahnya semua itu.</h3>
+<p>Aku tahu bagaimana rasanya ikut lomba ini itu, ngerasa harus tampil baik, bawa nama, ngejar hasil, sambil tetap harus kuat di sekolah dan tetap ingat keluarga. Hal-hal kayak gitu nggak pernah benar-benar ringan. Jadi, kalau hari ini kamu berdiri di tempatmu sekarang, itu karena kamu sudah melewati banyak hal yang nggak semua orang sanggup lihat.</p>
+</div>
+<div class="accent-line"></div>
+</article>
+<article class="quote-box tap-card tall-box">
+<div class="inner">
+<div class="kicker"><i></i> Penutup hati</div>
+<h3>Semoga semua capekmu pelan-pelan dibayar.</h3>
+<p>
+              Semoga yang kamu kejar bukan cuma hasil, tapi juga ketenangan. Semoga yang kamu bawa bukan cuma nama, tapi juga kebanggaan yang tumbuh pelan-pelan. Dan semoga setiap pengorbanan yang pernah kamu tahan nggak jatuh jadi sia-sia.
+            </p>
+</div>
+<div class="meter-wrap">
+<div class="meter"><i id="meterFill"></i></div>
+</div>
+</article>
+</div>
+</section>
+<section class="final-box lower-veil" id="hati">
+<div class="spark-belt"></div>
+<div class="depth-haze"></div>
+<div class="constellation-grid"></div>
+<div class="star-waves"></div>
+<div class="lower-orbit"></div>
+<div class="lower-sparks"></div>
+<div class="lower-glow"></div>
+<div class="final-grid">
+<div class="final-lead tap-card">
+<div class="kicker"><i></i> Yang paling nancleb ke hati</div>
+<h3>Semua yang kamu lalui itu nggak pernah kecil, dan nggak pernah sia-sia.</h3>
+<p>Kalau ada satu hal yang paling pengen halaman ini titipin, itu sederhana tapi dalam: perjuanganmu punya arti. Semua capek yang kamu tahan, semua ekspektasi yang kamu pikul, semua langkah yang kamu paksa tetap jalan, semuanya bukan kosong. Ada nilai di situ. Ada keberanian di situ. Ada bukti bahwa kamu pernah bertahan di hari yang berat, dan tetap milih buat maju.</p>
+<p style="margin-top: 12px; color: rgba(255,255,255,.86); line-height: 1.95;">Kamu nggak harus selalu terasa kuat buat disebut hebat. Kadang justru karena kamu sempat capek, sempat jatuh, sempat ngerasa berat, lalu tetap berdiri lagi, itu yang bikin semua ini begitu berharga. Dan di mata yang benar, semua itu terlihat. Semua itu dihargai. Semua itu tidak percuma.</p>
+</div>
+<div class="final-side">
+<div class="final-mini tap-card">
+<strong>Yang kamu bangun bukan cuma hasil.</strong>
+<span>Kamu juga lagi bangun ketahanan, kebiasaan baik, dan jejak yang bikin orang rumah bisa bangga tanpa harus banyak bicara.</span>
+</div>
+<div class="final-mini tap-card">
+<strong>Yang kamu bawa bukan cuma nama.</strong>
+<span>Kamu juga bawa harapan, doa, dan alasan kenapa semua pengorbanan itu layak dijaga sampai akhir.</span>
+</div>
+<div class="final-mini tap-card">
+<strong>Yang kamu lewati bukan hal ringan.</strong>
+<span>Karena itu, saat kamu sampai di sini, kamu pantas merasakan damai, bangga, dan lega sekaligus.</span>
+</div>
+</div>
+</div>
+<div class="final-callout tap-card" style="margin-top: 16px;">
+<h4>Dan kalau nanti kamu ragu sama dirimu sendiri, ingat ini:</h4>
+<p>semua yang pernah kamu perjuangkan sampai titik ini sudah cukup untuk membuktikan bahwa kamu bukan orang yang cuma lewat. Kamu orang yang benar-benar berjuang. Kamu orang yang benar-benar menaruh tenaga, hati, dan waktu. Jadi tidak, ini tidak sia-sia. Sama sekali tidak.</p>
+</div>
+</section>
+<section class="extra-section section lower-veil">
+<div class="spark-belt"></div>
+<div class="section-head">
+<div>
+<h2 class="section-title">Ruang kecil yang <span>nggak ingin dilupakan</span></h2>
+<p class="section-desc">Tambahan detail ini sengaja ditaruh di bawah supaya halaman tetap hidup sampai titik paling akhir, dan setiap bagian terakhir masih terasa memeluk.</p>
+</div>
+</div>
+<div class="extra-grid">
+<article class="extra-card tap-card">
+<div class="kicker"><i></i> Jejak</div>
+<h3>Setiap bekas lelah punya cerita.</h3>
+<p>Dan cerita itu bukan tanda kurang, tapi tanda bahwa kamu pernah menukar nyaman demi bertumbuh.</p>
+</article>
+<article class="extra-card tap-card">
+<div class="kicker"><i></i> Suara hati</div>
+<h3>Apa yang kamu tahan sering lebih berat dari yang orang kira.</h3>
+<p>Karena nggak semua beban butuh disuarakan agar menjadi nyata.</p>
+</article>
+<article class="extra-card tap-card">
+<div class="kicker"><i></i> Pegangan</div>
+<h3>Orang rumah jadi alasan yang terus nempel.</h3>
+<p>Dan alasan itu adalah bahan bakar yang kadang diam, tapi paling kuat menahanmu tetap melangkah.</p>
+</article>
+</div>
+<div class="bottom-note tap-card">
+<strong>Kalau hari ini kamu lagi ragu, baca pelan-pelan:</strong>
+<p>kamu nggak perlu menilai perjuanganmu dari seberapa cepat hasil datang. Ada hal-hal yang memang harus dipeluk dulu prosesnya. Ada rasa capek yang harus diakui dulu. Ada pengorbanan yang harus dihormati dulu. Dan setelah itu, baru terlihat betapa besar sebenarnya yang sudah kamu lewati.</p>
+</div>
+</section>
+<section class="bottom-cta" id="pesan">
+<div>
+<h2>Kalau semua ini diringkas, isinya tetap sama: aku bangga.</h2>
+<p>Bangga bukan karena kamu nggak pernah capek, tapi karena kamu tetap jalan walaupun capek. Bangga bukan karena semuanya gampang, tapi karena kamu tetap mengusahakan yang terbaik di tengah banyak tuntutan, harapan, dan pengorbanan.</p>
+</div>
+<a class="btn btn-primary next-btn" href="index_04.html" id="nextPageBtn">Pesan</a>
+</section>
+</main>
+<audio autoplay="" id="bgMusic" playsinline="" preload="auto" src="music1.mp3"></audio>
+<audio id="bgMusicNext" playsinline="" preload="auto" src="music1.1.mp3"></audio>
+<div class="mini-player" aria-live="polite">
+  <div class="mini-player-head">
+    <div class="mini-player-badge">♫</div>
+    <div class="mini-player-copy">
+      <strong id="miniPlayerTitle">Sebuah Apresiasi untuk Proses</strong>
+      <span id="miniPlayerState">Autoplay aktif di semua platform</span>
+    </div>
+  </div>
+  <button class="music-action mini-player-btn" id="miniPlayerToggle" type="button" aria-pressed="false">
+    <span class="mini-player-dot"></span>
+    <span id="miniPlayerLabel">PLAY</span>
+  </button>
+</div>
+<div class="music-float" id="musicFloat">
+  <button class="music-float-btn" id="floatingMusicToggle" type="button" aria-pressed="false" aria-label="Pause musik">
+    <span class="icon" id="floatingMusicIcon">⏸</span>
+    <span class="text" id="floatingMusicLabel">Pause Musik</span>
+  </button>
+</div>
+<script>
+    const feedback = document.getElementById('feedback');
+    const musicToggle = document.getElementById('musicToggle');
+    const miniPlayerToggle = document.getElementById('miniPlayerToggle');
+    const floatingMusicToggle = document.getElementById('floatingMusicToggle');
+    const floatingMusicLabel = document.getElementById('floatingMusicLabel');
+    const floatingMusicIcon = document.getElementById('floatingMusicIcon');
+    const musicLabel = document.getElementById('musicLabel');
+    const miniPlayerLabel = document.getElementById('miniPlayerLabel');
+    const musicNowTitle = document.getElementById('musicNowTitle');
+    const bgMusic = document.getElementById('bgMusic');
+    const bgMusicNext = document.getElementById('bgMusicNext');
+    const progressBar = document.getElementById('progressBar');
+    const timeNow = document.getElementById('timeNow');
+    const timeDur = document.getElementById('timeDur');
+    const meterFill = document.getElementById('meterFill');
+    const spaceModeToggle = document.getElementById('spaceModeToggle');
+    const musicChamber = document.getElementById('musicChamber');
+    const tapCards = Array.from(document.querySelectorAll('.tap-card'));
+    const pageTransition = document.getElementById('pageTransition');
+    const nextPageBtn = document.getElementById('nextPageBtn');
+    const themeChips = Array.from(document.querySelectorAll('.mini-pill'));
+    const trackCards = Array.from(document.querySelectorAll('.track-card'));
+    const introOverlay = document.getElementById('introOverlay');
+    const introSequence = Array.from(document.querySelectorAll('#introSequence .intro-line'));
+
+    const musicDisplay = document.querySelector('.music-display');
+    const miniPlayer = document.querySelector('.mini-player');
+    const miniPlayerTitle = document.getElementById('miniPlayerTitle');
+    const miniPlayerState = document.getElementById('miniPlayerState');
+    const playlist = [
+      { el: bgMusic, title: 'Sebuah Apresiasi untuk Proses' },
+      { el: bgMusicNext, title: 'Patah Tumbuh, yang Hilang Berganti' }
+    ];
+
+    let currentTrackIndex = 0;
+    let playing = false;
+    let hideTimer = null;
+    let themeMode = 0;
+    let introDone = false;
+    let autoStartAttempted = false;
+    const coarsePointer = window.matchMedia('(pointer: coarse)').matches;
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function showFeedback(text) {
+      feedback.textContent = text;
+      feedback.classList.add('show');
+      clearTimeout(hideTimer);
+      hideTimer = setTimeout(() => feedback.classList.remove('show'), 1200);
+    }
+
+    function randomDarkAccent() {
+      const combos = [
+        ['rgba(18,18,28,.40)', 'rgba(4,4,10,.28)'],
+        ['rgba(20,16,32,.38)', 'rgba(7,7,15,.26)'],
+        ['rgba(25,16,38,.38)', 'rgba(8,7,16,.26)'],
+        ['rgba(14,14,22,.40)', 'rgba(5,5,11,.28)']
+      ];
+      return combos[Math.floor(Math.random() * combos.length)];
+    }
+
+    function activateCard(card) {
+      const [a, b] = randomDarkAccent();
+      card.style.background = `linear-gradient(180deg, ${a}, ${b})`;
+      card.style.borderColor = 'rgba(255,255,255,.14)';
+      card.style.boxShadow = '0 18px 44px rgba(0,0,0,.34)';
+      card.style.transform = 'translateY(-3px) scale(1.01)';
+      showFeedback('Kotaknya jadi lebih hidup ✨');
+      setTimeout(() => {
+        card.style.transform = '';
+      }, 140);
+    }
+
+    tapCards.forEach((card) => {
+      card.addEventListener('click', () => activateCard(card));
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          activateCard(card);
+        }
+      });
+    });
+
+    const stars = document.querySelectorAll('.star');
+    if (!reducedMotion) {
+      stars.forEach((star, i) => {
+        star.style.animationDelay = `${(i * 0.37) % 4.8}s`;
+        if (!star.style.left) star.style.left = `${Math.random() * 100}%`;
+        if (!star.style.top) star.style.top = `${Math.random() * 100}%`;
+      });
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+      anchor.addEventListener('click', (e) => {
+        const id = anchor.getAttribute('href');
+        const el = document.querySelector(id);
+        if (el) {
+          e.preventDefault();
+          el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+
+    function formatTime(sec) {
+      if (!isFinite(sec) || sec < 0) return '0:00';
+      const m = Math.floor(sec / 60);
+      const s = Math.floor(sec % 60).toString().padStart(2, '0');
+      return `${m}:${s}`;
+    }
+
+    function getCurrentAudio() {
+      return playlist[currentTrackIndex].el;
+    }
+
+    function syncNowPlayingViews() {
+      const title = playlist[currentTrackIndex].title;
+      const stateText = playing ? 'Sedang menyala' : 'Autoplay aktif';
+      if (musicNowTitle) musicNowTitle.textContent = title;
+      if (miniPlayerTitle) miniPlayerTitle.textContent = title;
+      const musicStateText = document.getElementById('musicStateText');
+      if (musicStateText) musicStateText.textContent = stateText;
+      if (miniPlayerState) miniPlayerState.textContent = playing ? 'Sedang menyala di semua platform' : 'Autoplay aktif di semua platform';
+    }
+
+    function syncMusicLabel() {
+      const labelText = playing ? 'PAUSE' : 'PLAY';
+      if (musicLabel) musicLabel.textContent = labelText;
+      if (miniPlayerLabel) miniPlayerLabel.textContent = labelText;
+      if (floatingMusicToggle) floatingMusicToggle.setAttribute('aria-pressed', playing ? 'true' : 'false');
+      if (floatingMusicLabel) floatingMusicLabel.textContent = playing ? 'Jeda Musik' : 'Pause Musik';
+      if (floatingMusicIcon) floatingMusicIcon.textContent = playing ? '⏸' : '▶';
+      if (musicDisplay) musicDisplay.classList.toggle('playing', playing);
+      if (miniPlayer) miniPlayer.classList.toggle('playing', playing);
+      if (musicToggle) musicToggle.setAttribute('aria-pressed', playing ? 'true' : 'false');
+      if (miniPlayerToggle) miniPlayerToggle.setAttribute('aria-pressed', playing ? 'true' : 'false');
+      syncNowPlayingViews();
+    }
+
+    function syncTrackUI() {
+      trackCards.forEach((card, index) => {
+        card.classList.toggle('active', index === currentTrackIndex);
+      });
+      syncNowPlayingViews();
+    }
+
+    function loadTrack(index, shouldPlay = false) {
+      currentTrackIndex = (index + playlist.length) % playlist.length;
+      const audio = getCurrentAudio();
+      playlist.forEach((item, i) => {
+        if (i !== currentTrackIndex) {
+          item.el.pause();
+          item.el.currentTime = 0;
+        }
+      });
+      audio.currentTime = 0;
+      audio.load();
+      if (timeNow) timeNow.textContent = '0:00';
+      if (timeDur) timeDur.textContent = '0:00';
+      if (progressBar) progressBar.style.width = '0%';
+      if (meterFill) meterFill.style.width = '14%';
+      syncMusicLabel();
+      syncTrackUI();
+      if (shouldPlay) {
+        return audio.play().then(() => {
+          playing = true;
+          syncMusicLabel();
+          syncTrackUI();
+        });
+      }
+      return Promise.resolve();
+    }
+
+    function advanceTrack() {
+      const next = (currentTrackIndex + 1) % playlist.length;
+      loadTrack(next, true).catch(() => {
+        playing = false;
+        syncMusicLabel();
+        showFeedback('Musik belum bisa diputar');
+      });
+    }
+
+    function tryPlayMusic() {
+      if (autoStartAttempted && !playing) {
+        // keep a single autoplay attempt on mobile/desktop to avoid repeated decode work
+      }
+      const audio = getCurrentAudio();
+      const p = audio.play();
+      if (p && typeof p.catch === 'function') {
+        p.then(() => {
+          playing = true;
+          syncMusicLabel();
+          showFeedback('Musik menyala');
+        }).catch(() => {
+          showFeedback('Musik belum bisa diputar');
+        });
+      }
+    }
+
+    function togglePlayback() {
+      const audio = getCurrentAudio();
+      if (playing) {
+        audio.pause();
+        playing = false;
+        syncMusicLabel();
+        showFeedback('Musik dijeda');
+        return Promise.resolve();
+      }
+      return audio.play().then(() => {
+        playing = true;
+        syncMusicLabel();
+        showFeedback('Musik menyala');
+      });
+    }
+
+    const handleToggleClick = async () => {
+      try {
+        await togglePlayback();
+      } catch (error) {
+        showFeedback('Musik belum bisa diputar');
+      }
+    };
+
+    if (musicToggle) musicToggle.addEventListener('click', handleToggleClick);
+    if (miniPlayerToggle) miniPlayerToggle.addEventListener('click', handleToggleClick);
+    if (floatingMusicToggle) floatingMusicToggle.addEventListener('click', handleToggleClick);
+
+    trackCards.forEach((card) => {
+      card.addEventListener('click', async () => {
+        const index = Number(card.dataset.track || 0);
+        try {
+          await loadTrack(index, true);
+          showFeedback('Musik menyala');
+        } catch (error) {
+          showFeedback('Musik belum bisa diputar');
+        }
+      });
+    });
+
+    playlist.forEach((item, index) => {
+      item.el.addEventListener('loadedmetadata', () => {
+        if (index === currentTrackIndex) {
+          if (timeDur) timeDur.textContent = formatTime(item.el.duration);
+        }
+      });
+      item.el.addEventListener('timeupdate', () => {
+        if (index !== currentTrackIndex) return;
+        if (!isFinite(item.el.duration) || item.el.duration <= 0) return;
+        const pct = (item.el.currentTime / item.el.duration) * 100;
+        if (progressBar) progressBar.style.width = `${pct}%`;
+        if (timeNow) timeNow.textContent = formatTime(item.el.currentTime);
+        if (timeDur) timeDur.textContent = formatTime(item.el.duration);
+        if (meterFill) meterFill.style.width = `${Math.max(14, Math.min(100, pct))}%`;
+      });
+      item.el.addEventListener('ended', () => {
+        if (index !== currentTrackIndex) return;
+        advanceTrack();
+      });
+    });
+
+    syncTrackUI();
+    syncMusicLabel();
+
+    spaceModeToggle.addEventListener('click', () => {
+      themeMode = (themeMode + 1) % 3;
+      const modes = [
+        'linear-gradient(180deg, #04040a 0%, #090812 20%, #120f22 49%, #23153a 74%, #190f2a 100%)',
+        'linear-gradient(180deg, #05050b 0%, #0d0c18 20%, #1a122e 49%, #331b48 74%, #150f24 100%)',
+        'linear-gradient(180deg, #04040a 0%, #0b0914 20%, #170f28 49%, #39204d 74%, #120d1d 100%)'
+      ];
+      document.body.style.background = modes[themeMode];
+      musicChamber.style.boxShadow = themeMode === 0 ? '0 14px 32px rgba(0,0,0,.18)' : '0 18px 44px rgba(0,0,0,.28)';
+      showFeedback('Mode ruang berubah');
+    });
+
+    themeChips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        themeChips.forEach((c) => c.classList.remove('active'));
+        chip.classList.add('active');
+        showFeedback(`Mode ${chip.textContent.trim()} aktif`);
+      });
+    });
+
+    const hero = document.querySelector('.hero');
+    if (hero && !coarsePointer && !reducedMotion) {
+      hero.addEventListener('mousemove', (e) => {
+        const rect = hero.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - 0.5;
+        const y = (e.clientY - rect.top) / rect.height - 0.5;
+        hero.style.transform = `perspective(1200px) rotateX(${(-y * 1.2).toFixed(2)}deg) rotateY(${(x * 1.2).toFixed(2)}deg)`;
+      });
+      hero.addEventListener('mouseleave', () => {
+        hero.style.transform = 'perspective(1200px) rotateX(0deg) rotateY(0deg)';
+      });
+    }
+
+    if (!coarsePointer && !reducedMotion) {
+      setInterval(() => {
+        if (!playing && meterFill) {
+          const v = 14 + Math.random() * 10;
+          meterFill.style.width = `${v}%`;
+        }
+      }, 2600);
+    }
+
+    function transitionTo(url) {
+      pageTransition.classList.add('is-active');
+      document.querySelectorAll('a, button').forEach((el) => {
+        if (el !== nextPageBtn) el.classList.add('is-leaving');
+      });
+      setTimeout(() => {
+        window.location.href = url;
+      }, 1350);
+    }
+
+    nextPageBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      transitionTo(nextPageBtn.href);
+    });
+
+    function startAutoplayAttempts() {
+      if (autoStartAttempted) return;
+      autoStartAttempted = true;
+
+      const audio = getCurrentAudio();
+      audio.autoplay = true;
+      audio.playsInline = true;
+      audio.preload = 'auto';
+      audio.volume = 1;
+      audio.load();
+
+      const attempt = () => {
+        const p = audio.play();
+        if (p && typeof p.catch === 'function') {
+          p.then(() => {
+            playing = true;
+            syncMusicLabel();
+            showFeedback('Musik menyala');
+          }).catch(() => {
+            // Browser autoplay policy can still block playback on some devices.
+            // We retry a few times during startup and after the intro reveal.
+          });
+        }
+      };
+
+      attempt();
+      setTimeout(attempt, 500);
+      setTimeout(attempt, 1400);
+      setTimeout(attempt, 2600);
+    }
+
+    function endIntro() {
+      if (introDone) return;
+      introDone = true;
+      introOverlay.classList.add('hide');
+      setTimeout(() => {
+        introOverlay.style.display = 'none';
+      }, 1350);
+    }
+
+    function playIntroSequence() {
+      const steps = [0, 850, 1750];
+      introSequence.forEach((el, idx) => {
+        setTimeout(() => el.classList.add('show'), steps[idx]);
+      });
+      setTimeout(endIntro, 3200);
+    }
+
+    window.addEventListener('load', () => {
+      startAutoplayAttempts();
+      playIntroSequence();
+      pageTransition.classList.remove('is-active');
+      setTimeout(() => {
+        if (!playing) startAutoplayAttempts();
+      }, 1400);
+      setTimeout(() => {
+        if (!playing) startAutoplayAttempts();
+      }, 3600);
+    });
+
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden && introDone && !playing) {
+        startAutoplayAttempts();
+      }
+    });
+
+    // Keep the page light for mobile: no extra generated floating nodes.
+  </script>
+</body>
+</html>
